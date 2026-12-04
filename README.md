@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/cards/01-header.svg" width="100%" alt="Abdul Sami Uthwal — AI/ML & Software Engineer" />
+  <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/01-header.svg?v=2" width="100%" alt="Abdul Sami Uthwal — AI/ML & Software Engineer" />
 </p>
 
 <p align="center">
