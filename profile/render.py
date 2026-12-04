@@ -17,6 +17,7 @@ import math
 import os
 import random
 import re
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -323,8 +324,15 @@ def load_achievements():
             found.append((slug, int(tier.group(1)) if tier else 1))
         print(f"  achievements: live ({len(found)})")
         return found
-    except Exception:
-        print("  achievements: none unlocked yet (0)")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            # GitHub returns HTTP 404 for ?tab=achievements when 0 achievements exist
+            print("  achievements: none unlocked yet (0)")
+        else:
+            print(f"  achievements: HTTP {e.code}")
+        return []
+    except Exception as e:
+        print(f"  achievements: check skipped ({type(e).__name__})")
         return []
 
 
