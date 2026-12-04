@@ -540,17 +540,17 @@ def header(st):
 
 
 # ─────────── 02 · ABOUT as a live chat ───────────
-def about(avatar_src, credly_count):
+def about(avatar_src, credly_count, repos_count=23):
     W = 1280
     msgs = [
         ("in", "Hey! Quick intro?"),
-        ("out", "Hi, I’m Abdul Sami Uthwal — AI/ML & Software Engineer (BSSE, TUF)."),
-        ("in", "What systems have you shipped?"),
-        ("out", "Multi-agent workflows (Larvi), YOLOv8 vision (VIGILANT-EYE) & FastAPI RAG APIs."),
-        ("in", "Verified industry experience?"),
-        ("out", "4 internships: FlyRank Corp. (USA), DEVFORGE, DecodeLabs & DevelopersHub."),
-        ("in", "Credentials & certifications?"),
-        ("out", f"{credly_count} live Credly badges (IBM, Google, AWS, Cisco), 20 Anthropic courses & 85 records."),
+        ("out", "Hi, I’m Abdul Sami — an AI/ML & Software Engineer."),
+        ("in", "What do you build?"),
+        ("out", "Production AI agents, RAG APIs and computer vision apps."),
+        ("in", "Tech you reach for?"),
+        ("out", "Python · PyTorch · LangGraph · FastAPI · YOLOv8 · React"),
+        ("in", "And right now?"),
+        ("out", f"4 AI internships, {repos_count} public repos & {credly_count} Credly badges — building scalable LLM systems."),
     ]
     D = 22
     header_bar = (
@@ -558,7 +558,7 @@ def about(avatar_src, credly_count):
         f'<clipPath id="av"><circle cx="58" cy="39" r="22"/></clipPath><image href="{avatar_src}" xlink:href="{avatar_src}" x="36" y="17" width="44" height="44" clip-path="url(#av)"/>'
         f'<circle cx="76" cy="56" r="6" fill="{SAGE}" stroke="{BG2}" stroke-width="3"/>'
         f'<text x="96" y="36" class="b" font-weight="700" font-size="18" fill="{TEXT}">{esc(NAME)}</text>'
-        f'<text x="96" y="57" class="m" font-size="12" fill="{SAGE}">online · engineering production AI systems</text>'
+        f'<text x="96" y="57" class="m" font-size="12" fill="{SAGE}">online · usually replies in a commit</text>'
         f'<text x="{W - 32}" y="45" text-anchor="end" class="m" font-size="12" fill="{DIM}">ABOUT ME</text>'
     )
     chat_body = ""
@@ -1285,7 +1285,7 @@ if __name__ == "__main__":
     badges, clive = load_credly()
     achs = load_achievements()
     av = header(st)
-    about(av, len(badges))
+    about(av, len(badges), st["repos"])
     stack()
     stats_card(st)
     langs_card(st)
