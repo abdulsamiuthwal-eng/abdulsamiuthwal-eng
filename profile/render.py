@@ -511,7 +511,7 @@ def header(st):
     chips = [
         ("pin", "Lahore, Punjab, Pakistan"),
         ("cap", "The University of Faisalabad · BSSE"),
-        ("bolt", "Focus: PyTorch · LangGraph · YOLOv8 · FastAPI"),
+        ("bolt", "Focus: Autonomous Agents · GenAI · MCP · RAG · FastAPI"),
     ]
     y = 322
     for k, (ic, t) in enumerate(chips):
