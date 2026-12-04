@@ -200,7 +200,7 @@ def load_stats():
       repositoriesContributedTo(contributionTypes:[COMMIT,PULL_REQUEST,ISSUE]){totalCount}
       pullRequests{totalCount} issues{totalCount}
       repositories(ownerAffiliations:OWNER,first:100,isFork:false,privacy:PUBLIC,orderBy:{field:PUSHED_AT,direction:DESC}){totalCount
-        nodes{stargazerCount languages(first:8,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}
+        nodes{stargazerCount languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}
       contributionsCollection{totalCommitContributions restrictedContributionsCount
         contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
     u = gql(q, {"u": USER})["user"]
@@ -209,8 +209,15 @@ def load_stats():
     langs = {}
     for n in u["repositories"]["nodes"]:
         for e in n["languages"]["edges"]:
-            k = e["node"]["name"]
-            langs.setdefault(k, [0, e["node"]["color"] or "#888888"])
+            raw_k = e["node"]["name"]
+            if raw_k == "Jupyter Notebook":
+                # Combine notebooks with Python scripts so Python reflects full ML/AI usage
+                k, col = "Python", "#3572A5"
+            else:
+                k, col = raw_k, (e["node"]["color"] or "#888888")
+            langs.setdefault(k, [0, col])
+            if raw_k == "Python" and e["node"]["color"]:
+                langs[k][1] = e["node"]["color"]
             langs[k][0] += e["size"]
     created = dt.date.fromisoformat(u["createdAt"][:10])
     months = max(1, (dt.date.today() - created).days // 30)
@@ -685,7 +692,7 @@ def stats_card(st):
 
 def langs_card(st):
     W, H = 630, 380
-    langs = [l for l in st["langs"] if l[1] > 0][:7]
+    langs = [l for l in st["langs"] if l[1] > 0][:10]
     tot = sum(l[1] for l in langs) or 1
     body = card(W, H, "Most Used Languages")
     cx, cy, rx, ry, th = 175, 220, 134, 67, 26
@@ -706,8 +713,9 @@ def langs_card(st):
                 edge = [(cx + rx * math.cos(l0 + (l1 - l0) * i / s2), cy + ry * math.sin(l0 + (l1 - l0) * i / s2)) for i in range(s2 + 1)]
                 wall += f'<path d="{poly(edge + [(x, y + th) for x, y in edge[::-1]])}" fill="{shade(col, .55)}"/>'
         lift = "lift" if k == 0 else ""
-        segs_side += f'<g class="seg {lift}" style="animation-delay:{.2 + k * .12:.2f}s">{wall}</g>'
-        segs_top += f'<g class="seg {lift}" style="animation-delay:{.2 + k * .12:.2f}s"><path d="{top}" fill="{col}" stroke="{BG}" stroke-width="1.5"/></g>'
+        sw = 1.5 if (a1 - a) >= 0.04 else 0.4
+        segs_side += f'<g class="seg {lift}" style="animation-delay:{.2 + k * .09:.2f}s">{wall}</g>'
+        segs_top += f'<g class="seg {lift}" style="animation-delay:{.2 + k * .09:.2f}s"><path d="{top}" fill="{col}" stroke="{BG}" stroke-width="{sw}"/></g>'
         a = a1
     body += (
         f'<ellipse cx="{cx}" cy="{cy + th + 16}" rx="{rx + 6}" ry="{ry * .5}" fill="#000" opacity=".4"/>'
@@ -715,13 +723,16 @@ def langs_card(st):
         f'<ellipse cx="{cx}" cy="{cy}" rx="{rx * k_in - 1:.0f}" ry="{ry * k_in - 1:.0f}" fill="{BG}"/>'
         f'<text x="{cx}" y="{cy + 7}" text-anchor="middle" class="b pop" font-weight="800" font-size="20" fill="{TEXT}" style="animation-delay:1s">{len(st["langs"])} langs</text>'
     )
+    n_rows = len(langs)
+    y0 = 108 if n_rows <= 7 else 102
+    step = 36 if n_rows <= 7 else max(25, (H - 36 - y0) // max(1, n_rows - 1))
+    sw_box, f_name, f_pct = (14, 16, 13) if n_rows <= 7 else (12, 14, 12)
     for k, (n, v, col) in enumerate(langs):
-        ly = 110 + k * 36
-        disp_n = "Jupyter" if n == "Jupyter Notebook" else n
+        ly = y0 + k * step
         body += (
-            f'<g class="rise" style="animation-delay:{.5 + k * .07:.2f}s"><rect x="358" y="{ly - 13}" width="14" height="14" rx="4" fill="{col}"/>'
-            f'<text x="382" y="{ly}" class="b" font-weight="500" font-size="16" fill="{TEXT}">{esc(disp_n)}</text>'
-            f'<text x="{W - 32}" y="{ly}" text-anchor="end" class="m" font-size="13" fill="{MUTE}">{100 * v / tot:.1f}%</text></g>'
+            f'<g class="rise" style="animation-delay:{.5 + k * .06:.2f}s"><rect x="358" y="{ly - sw_box + 2}" width="{sw_box}" height="{sw_box}" rx="4" fill="{col}"/>'
+            f'<text x="380" y="{ly}" class="b" font-weight="500" font-size="{f_name}" fill="{TEXT}">{esc(n)}</text>'
+            f'<text x="{W - 32}" y="{ly}" text-anchor="end" class="m" font-size="{f_pct}" fill="{MUTE}">{100 * v / tot:.2f}%</text></g>'
         )
     css = (
         ".seg{animation:seg 1s cubic-bezier(.34,1.56,.64,1) both}@keyframes seg{from{opacity:0;transform:translateY(-40px)}}"
