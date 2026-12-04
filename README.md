@@ -46,7 +46,7 @@
 
 <p align="center">
   <a href="https://my-credentials.vercel.app/#internships-flyrank" target="_blank">
-    <img src="./profile/cards/10-internships.svg" width="100%" alt="Verified AI & ML engineering internships" />
+    <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/10-internships.svg?v=2" width="100%" alt="Verified AI & ML engineering internships" />
   </a>
 </p>
 
