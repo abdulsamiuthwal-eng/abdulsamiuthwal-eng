@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="./profile/cards/04-stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./profile/cards/04-languages.svg" width="49%" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/04-languages.svg?v=2" width="49%" alt="Most used languages" />
 </p>
 
 <p align="center">
