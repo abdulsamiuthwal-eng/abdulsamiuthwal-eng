@@ -442,25 +442,53 @@ def header(st):
     while tw("b8", NAME, name_size, -2.0) > (W - x0 - 40) and name_size > 46:
         name_size -= 2
     roles = [
-        "AI/ML Engineer & Data Scientist",
-        "Autonomous Agent & RAG Architect",
-        "YOLOv8 Vision & FastAPI Developer",
-        "BS Software Eng. · TUF (2022–2026)",
+        "SOFTWARE ENGINEER",
+        "🤖 AI/ML DEVELOPER",
+        "✨ GENERATIVE AI ENGINEER",
+        "🧠 LLM & RAG DEVELOPER",
+        "💬 AI CHATBOT DEVELOPER",
+        "⚡ PYTHON & FASTAPI DEVELOPER",
+        "👁️ COMPUTER VISION & NLP",
+        "🏗️ BUILDING PRODUCTION-READY AI SYSTEMS",
     ]
-    TD, n = 14, len(roles)
+
+    def _units(s):
+        out = []
+        for ch in s:
+            if ch == "\ufe0f" and out:
+                out[-1] += ch
+            else:
+                out.append(ch)
+        return out
+
+    def _uwidth(u):
+        # Emojis fall back outside Fragment Mono and render ~29px wide at 21px
+        return tw("mo", u, 21) if ord(u[0]) < 128 else 30.0
+
+    TD, n = 28, len(roles)
     per = 100 / n
     typing, css_type = "", ""
     for k, r in enumerate(roles):
-        wpx = tw("mo", r, 21) + 4
+        us = _units(r)
+        cum = [0.0]
+        for u in us:
+            cum.append(cum[-1] + _uwidth(u))
+        wpx = cum[-1] + 24
         a0, a1 = k * per, (k + 1) * per
         t_in, t_out = a0 + per * .38, a0 + per * .97
         typing += (
-            f'<g class="ty{k}"><clipPath id="tc{k}"><rect class="tw{k}" x="{x0}" y="236" width="{wpx:.0f}" height="36"/></clipPath>'
+            f'<g class="ty{k}"><clipPath id="tc{k}"><rect class="tw{k}" x="{x0}" y="233" width="{wpx:.0f}" height="40"/></clipPath>'
             f'<text x="{x0}" y="262" class="m" font-size="21" fill="{BUTTER}" clip-path="url(#tc{k})">{esc(r)}</text>'
             f'<rect class="cu{k}" x="{x0}" y="240" width="11" height="27" fill="{TANG}"/></g>'
         )
-        steps_w = "".join(f"{a0 + (t_in - a0) * j / len(r):.2f}%{{width:{tw('mo', r[:j], 21):.0f}px}}" for j in range(len(r) + 1))
-        steps_x = "".join(f"{a0 + (t_in - a0) * j / len(r):.2f}%{{transform:translateX({tw('mo', r[:j], 21) + 2:.0f}px)}}" for j in range(len(r) + 1))
+        steps_w = "".join(
+            f"{a0 + (t_in - a0) * j / len(us):.2f}%{{width:{cum[j] + (16 if j == len(us) else 0):.0f}px}}"
+            for j in range(len(us) + 1)
+        )
+        steps_x = "".join(
+            f"{a0 + (t_in - a0) * j / len(us):.2f}%{{transform:translateX({cum[j] + 2:.0f}px)}}"
+            for j in range(len(us) + 1)
+        )
         css_type += (
             f".ty{k}{{opacity:0;animation:ty{k} {TD}s linear infinite}}@keyframes ty{k}{{0%{{opacity:0}}{max(0, a0 - .01):.2f}%{{opacity:0}}{a0:.2f}%,{a1 - .01:.2f}%{{opacity:1}}{a1:.2f}%,100%{{opacity:0}}}}"
             f".tw{k}{{animation:tw{k} {TD}s steps(1) infinite}}@keyframes tw{k}{{0%{{width:0}}{steps_w}{t_out:.2f}%{{width:0}}}}"
