@@ -1188,7 +1188,7 @@ def repos():
 LINKS = [
     ("gmail", "Email", "email"),
     ("linkedin", "LinkedIn", "linkedin"),
-    ("github", "GitHub", "github"),
+    ("coursera", "Coursera", "coursera"),
     ("vercel", "Portfolio", "portfolio"),
     ("credentials", "Credentials", "credentials"),
     ("credly", "Credly", "credly"),
