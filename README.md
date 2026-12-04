@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile/cards/02-about.svg" width="100%" alt="About Abdul Sami Uthwal — live intro" />
+  <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/02-about.svg?v=2" width="100%" alt="About Abdul Sami Uthwal — live intro" />
 </p>
 
 <p align="center">
