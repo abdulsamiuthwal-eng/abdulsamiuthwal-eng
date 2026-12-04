@@ -909,22 +909,25 @@ def contrib(st):
 def activity(st):
     W, H = 1280, 410
     raw = [d for d in st["days"] if d[0] >= "2026-04-01"][-(52 * 7):]
-    if len(raw) < 14:
-        raw = st["days"][-(36 * 7):]
-    rem = len(raw) % 7
-    if rem:
-        raw = raw[rem:]
-    n_w = max(2, len(raw) // 7)
-    weeks = [
-        (raw[i * 7][0], sum(c for _, c in raw[i * 7 : (i + 1) * 7]))
-        for i in range(n_w)
-    ]
-    vals = [c for _, c in weeks]
+    if len(raw) < 30:
+        raw = st["days"]
+    by_m = {}
+    for ds, c in raw:
+        ym = ds[:7]
+        by_m[ym] = by_m.get(ym, 0) + c
+    months = sorted(by_m.items())
+    # Skip leading zero months before the user's first active month
+    first_nz = next((i for i, (_, v) in enumerate(months) if v > 0), 0)
+    months = months[first_nz:]
+    if len(months) < 2:
+        months = sorted(by_m.items())[-2:]
+    vals = [v for _, v in months]
     mx = max(vals) or 1
     x0, x1, y1, ht = 90, W - 110, H - 64, 185
     dx, dy = 42, -30
     pts = [(x0 + (x1 - x0) * i / (len(vals) - 1), y1 - ht * v / mx) for i, v in enumerate(vals)]
-    sub_lbl = f"{dt.date.fromisoformat(weeks[0][0]):%b %Y} – PRESENT · WEEKLY · 3D".upper()
+    start_d = dt.date.fromisoformat(f"{months[0][0]}-01")
+    sub_lbl = f"{start_d:%b %Y} – PRESENT · MONTHLY · 3D".upper()
     body = card(W, H, "Contribution Activity", sub_lbl)
     for k in range(10):
         x = x0 + (x1 - x0) * k / 9
@@ -953,26 +956,23 @@ def activity(st):
         f'<path d="{ridge}" stroke="{BUTTER}" stroke-width="2.2" stroke-linejoin="round"/></g>'
         f'<circle r="7" fill="{TEXT}" stroke="{TANG}" stroke-width="3"><animateMotion path="{ridge}" dur="8s" begin="1.6s" repeatCount="indefinite"/></circle>'
     )
-    last_m, last_lx = None, -999
-    for i, (ds, _) in enumerate(weeks):
-        d_obj = dt.date.fromisoformat(ds)
-        if d_obj.month != last_m:
-            last_m = d_obj.month
-            lx = pts[i][0]
-            if lx - last_lx >= 52:
-                lbl = f"{d_obj:%b} '{d_obj:%y}" if (i == 0 or d_obj.month == 1) else f"{d_obj:%b}"
-                body += f'<text x="{lx:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{lbl}</text>'
-                last_lx = lx
-    d_end = dt.date.fromisoformat(raw[-1][0])
-    if d_end.month != last_m and (x1 - last_lx) >= 52:
-        body += f'<text x="{x1:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{d_end:%b} \'{d_end:%y}</text>'
+    last_lx = -999
+    for i, (ym, _) in enumerate(months):
+        d_obj = dt.date.fromisoformat(f"{ym}-01")
+        lx = pts[i][0]
+        if lx - last_lx >= 52:
+            lbl = f"{d_obj:%b} '{d_obj:%y}" if (i == 0 or i == len(months) - 1 or d_obj.month == 1) else f"{d_obj:%b}"
+            body += f'<text x="{lx:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{lbl}</text>'
+            last_lx = lx
     pk = max(range(len(vals)), key=lambda i: vals[i])
     px_, py_ = pts[pk]
-    bx = min(max(px_, x0 + 52), x1 - 52)
+    pk_lbl = f"peak · {vals[pk]}"
+    pw = max(96, round(tw("mo", pk_lbl, 12) + 28))
+    bx = min(max(px_, x0 + pw / 2), x1 - pw / 2)
     body += (
         f'<g class="pop" style="animation-delay:1.6s"><path d="M{px_:.0f} {py_ - 8:.0f}V{py_ - 34:.0f}" stroke="{TEXT}" stroke-width="1.2"/>'
-        f'<rect x="{bx - 48:.0f}" y="{py_ - 62:.0f}" width="96" height="28" rx="8" fill="{TEXT}"/>'
-        f'<text x="{bx:.0f}" y="{py_ - 43:.0f}" text-anchor="middle" class="m" font-size="12" fill="{BG}">peak · {vals[pk]}</text></g>'
+        f'<rect x="{bx - pw / 2:.0f}" y="{py_ - 62:.0f}" width="{pw}" height="28" rx="8" fill="{TEXT}"/>'
+        f'<text x="{bx:.0f}" y="{py_ - 43:.0f}" text-anchor="middle" class="m" font-size="12" fill="{BG}">{pk_lbl}</text></g>'
     )
     css = ".up3{transform-box:fill-box;transform-origin:bottom;animation:up3 1.6s .2s cubic-bezier(.34,1.3,.64,1) both}@keyframes up3{from{transform:scaleY(0)}}"
     doc("07-activity-apr.svg", W, H, body, css, fonts=("b7", "mo"))
