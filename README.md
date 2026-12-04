@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile/cards/07-activity.svg" width="100%" alt="Contribution activity, last 60 days" />
+  <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/07-activity.svg?v=2" width="100%" alt="Contribution activity, last 12 months (weekly)" />
 </p>
 
 <p align="center">
