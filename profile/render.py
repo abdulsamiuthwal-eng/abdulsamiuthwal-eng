@@ -900,7 +900,12 @@ def contrib(st):
 # ─────────── 07 · ACTIVITY as a 3D extruded ribbon ───────────
 def activity(st):
     W, H = 1280, 410
-    raw = st["days"][-(52 * 7):]
+    raw = [d for d in st["days"] if d[0] >= "2026-04-01"][-(52 * 7):]
+    if len(raw) < 14:
+        raw = st["days"][-(36 * 7):]
+    rem = len(raw) % 7
+    if rem:
+        raw = raw[rem:]
     n_w = max(2, len(raw) // 7)
     weeks = [
         (raw[i * 7][0], sum(c for _, c in raw[i * 7 : (i + 1) * 7]))
@@ -911,9 +916,10 @@ def activity(st):
     x0, x1, y1, ht = 90, W - 110, H - 64, 185
     dx, dy = 42, -30
     pts = [(x0 + (x1 - x0) * i / (len(vals) - 1), y1 - ht * v / mx) for i, v in enumerate(vals)]
-    body = card(W, H, "Contribution Activity", "LAST 12 MONTHS · WEEKLY · 3D")
-    for k in range(13):
-        x = x0 + (x1 - x0) * k / 12
+    sub_lbl = f"{dt.date.fromisoformat(weeks[0][0]):%b %Y} – PRESENT · WEEKLY · 3D".upper()
+    body = card(W, H, "Contribution Activity", sub_lbl)
+    for k in range(10):
+        x = x0 + (x1 - x0) * k / 9
         body += f'<path d="M{x:.0f} {y1}l{dx} {dy}" stroke="{LINE}"/>'
     for k in range(4):
         body += f'<path d="M{x0 + dx * k / 3:.0f} {y1 + dy * k / 3:.0f}H{x1 + dx * k / 3:.0f}" stroke="{LINE}"/>'
