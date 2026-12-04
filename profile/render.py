@@ -1100,24 +1100,36 @@ def achievements(achs):
 def internships():
     W, H = 1280, 300
     P = [
-        ("python", "FlyRank Corp.", "37", "ML tasks · Search ML · FR-D11", .95, TANG),
-        ("fastapi", "DEVFORGE", "9 wks", "AI Eng · Larvi, RAG · DFL-1360", .90, BLUSH),
-        ("opencv", "DecodeLabs", "4", "AI apps · NeuroVision · AI086527", .88, SAGE),
-        ("langchain", "DevelopersHub", "6 wks", "AI/ML · RAG & LLM · DHC-3562", .86, BUTTER),
+        ("flyrank.png", "python", "FlyRank Corp.", "37", "ML tasks · Search ML · FR-D11", .95, TANG),
+        ("devforge.png", "fastapi", "DEVFORGE", "9 wks", "AI Eng · Larvi, RAG · DFL-1360", .90, BLUSH),
+        ("decodelabs.png", "opencv", "DecodeLabs", "4", "AI apps · NeuroVision · AI086527", .88, SAGE),
+        ("developershub.png", "langchain", "DevelopersHub", "6 wks", "AI/ML · RAG & LLM · DHC-3562", .86, BUTTER),
     ]
     body = card(W, H, "Engineering Internships", "4 VERIFIED TRACKS · MAY – SEP 2026")
     w = (W - 64 - 3 * 16) / 4
-    for k, (slug, name, num, lab, fr, col) in enumerate(P):
+    for k, (logo_fn, wm_slug, name, num, lab, fr, col) in enumerate(P):
         x = 32 + k * (w + 16)
+        logo_path = ROOT / "logos" / logo_fn
+        logo_b64 = ""
+        if logo_path.exists():
+            logo_b64 = "data:image/png;base64," + base64.b64encode(logo_path.read_bytes()).decode()
+        if logo_b64:
+            badge_svg = (
+                f'<image href="{logo_b64}" xlink:href="{logo_b64}" x="{x + 20:.0f}" y="98" width="46" height="46" clip-path="url(#cl{k})" preserveAspectRatio="xMidYMid slice"/>'
+                f'<rect x="{x + 20:.0f}" y="98" width="46" height="46" rx="12" stroke="{INK}" stroke-opacity=".22" stroke-width="1.2"/>'
+            )
+        else:
+            badge_svg = f'<rect x="{x + 20:.0f}" y="98" width="46" height="46" rx="12" fill="{INK}"/>{icon(wm_slug, round(x + 31), 109, 24)}'
         body += (
             f'<defs><linearGradient id="cc{k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{shade(col, 1.15)}"/><stop offset="1" stop-color="{col}"/></linearGradient>'
             f'<clipPath id="ck{k}"><rect x="{x:.0f}" y="78" width="{w:.0f}" height="196" rx="18"/></clipPath>'
+            f'<clipPath id="cl{k}"><rect x="{x + 20:.0f}" y="98" width="46" height="46" rx="12"/></clipPath>'
             f'<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'
             f'<g class="rise" style="animation-delay:{.15 + k * .1:.2f}s"><g class="hover" style="animation-delay:{-k * .7:.1f}s">'
             f'<rect x="{x:.0f}" y="78" width="{w:.0f}" height="196" rx="18" fill="url(#cc{k})"/>'
-            f'<g clip-path="url(#ck{k})"><g opacity=".14" transform="rotate(-14 {x + w - 50:.0f} 200)">{icon(slug, round(x + w - 120), 130, 130, INK)}</g>'
+            f'<g clip-path="url(#ck{k})"><g opacity=".14" transform="rotate(-14 {x + w - 50:.0f} 200)">{icon(wm_slug, round(x + w - 120), 130, 130, INK)}</g>'
             f'<rect x="{x:.0f}" y="78" width="{w * .5:.0f}" height="196" fill="url(#sh)" class="shine" style="animation-delay:{k * .8:.1f}s"/></g>'
-            f'<rect x="{x + 20:.0f}" y="98" width="46" height="46" rx="12" fill="{INK}"/>{icon(slug, round(x + 31), 109, 24)}'
+            f'{badge_svg}'
             f'<text x="{x + 78:.0f}" y="127" class="b" font-weight="800" font-size="18" fill="{INK}">{esc(name)}</text>'
             f'<text x="{x + 20:.0f}" y="206" class="b" font-weight="800" font-size="50" letter-spacing="-2" fill="{INK}">{esc(num)}</text>'
             f'<text x="{x + 22:.0f}" y="232" class="m" font-size="11.5" fill="{INK}" opacity=".78">{esc(lab)}</text>'
