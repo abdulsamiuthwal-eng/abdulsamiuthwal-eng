@@ -899,15 +899,20 @@ def contrib(st):
 # ─────────── 07 · ACTIVITY as a 3D extruded ribbon ───────────
 def activity(st):
     W, H = 1280, 410
-    days = st["days"][-60:]
-    vals = [c for _, c in days]
+    raw = st["days"][-(52 * 7):]
+    n_w = max(2, len(raw) // 7)
+    weeks = [
+        (raw[i * 7][0], sum(c for _, c in raw[i * 7 : (i + 1) * 7]))
+        for i in range(n_w)
+    ]
+    vals = [c for _, c in weeks]
     mx = max(vals) or 1
     x0, x1, y1, ht = 90, W - 110, H - 64, 185
     dx, dy = 42, -30
     pts = [(x0 + (x1 - x0) * i / (len(vals) - 1), y1 - ht * v / mx) for i, v in enumerate(vals)]
-    body = card(W, H, "Contribution Activity", "LAST 60 DAYS · 3D")
-    for k in range(0, 61, 5):
-        x = x0 + (x1 - x0) * k / 60
+    body = card(W, H, "Contribution Activity", "LAST 12 MONTHS · WEEKLY · 3D")
+    for k in range(13):
+        x = x0 + (x1 - x0) * k / 12
         body += f'<path d="M{x:.0f} {y1}l{dx} {dy}" stroke="{LINE}"/>'
     for k in range(4):
         body += f'<path d="M{x0 + dx * k / 3:.0f} {y1 + dy * k / 3:.0f}H{x1 + dx * k / 3:.0f}" stroke="{LINE}"/>'
@@ -933,14 +938,26 @@ def activity(st):
         f'<path d="{ridge}" stroke="{BUTTER}" stroke-width="2.2" stroke-linejoin="round"/></g>'
         f'<circle r="7" fill="{TEXT}" stroke="{TANG}" stroke-width="3"><animateMotion path="{ridge}" dur="8s" begin="1.6s" repeatCount="indefinite"/></circle>'
     )
-    for i in range(0, len(days), 7):
-        body += f'<text x="{pts[i][0]:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{dt.date.fromisoformat(days[i][0]):%d %b}</text>'
+    last_m, last_lx = None, -999
+    for i, (ds, _) in enumerate(weeks):
+        d_obj = dt.date.fromisoformat(ds)
+        if d_obj.month != last_m:
+            last_m = d_obj.month
+            lx = pts[i][0]
+            if lx - last_lx >= 52:
+                lbl = f"{d_obj:%b} '{d_obj:%y}" if (i == 0 or d_obj.month == 1) else f"{d_obj:%b}"
+                body += f'<text x="{lx:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{lbl}</text>'
+                last_lx = lx
+    d_end = dt.date.fromisoformat(raw[-1][0])
+    if d_end.month != last_m and (x1 - last_lx) >= 52:
+        body += f'<text x="{x1:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{d_end:%b} \'{d_end:%y}</text>'
     pk = max(range(len(vals)), key=lambda i: vals[i])
     px_, py_ = pts[pk]
+    bx = min(max(px_, x0 + 52), x1 - 52)
     body += (
         f'<g class="pop" style="animation-delay:1.6s"><path d="M{px_:.0f} {py_ - 8:.0f}V{py_ - 34:.0f}" stroke="{TEXT}" stroke-width="1.2"/>'
-        f'<rect x="{px_ - 46:.0f}" y="{py_ - 62:.0f}" width="92" height="28" rx="8" fill="{TEXT}"/>'
-        f'<text x="{px_:.0f}" y="{py_ - 43:.0f}" text-anchor="middle" class="m" font-size="12" fill="{BG}">peak · {vals[pk]}</text></g>'
+        f'<rect x="{bx - 48:.0f}" y="{py_ - 62:.0f}" width="96" height="28" rx="8" fill="{TEXT}"/>'
+        f'<text x="{bx:.0f}" y="{py_ - 43:.0f}" text-anchor="middle" class="m" font-size="12" fill="{BG}">peak · {vals[pk]}</text></g>'
     )
     css = ".up3{transform-box:fill-box;transform-origin:bottom;animation:up3 1.6s .2s cubic-bezier(.34,1.3,.64,1) both}@keyframes up3{from{transform:scaleY(0)}}"
     doc("07-activity.svg", W, H, body, css, fonts=("b7", "mo"))
