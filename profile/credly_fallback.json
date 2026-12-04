@@ -1,0 +1,2933 @@
+{
+  "data": [
+    {
+      "id": "8af18e3d-230e-43fa-b099-210523f335f9",
+      "expires_at_date": null,
+      "issued_at_date": "2026-11-24",
+      "issued_to": "ABDUL SAMI UTHWAL",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-11-24T02:27:27.339-06:00",
+      "expires_at": null,
+      "issued_at": "2026-11-24T02:27:27.000-06:00",
+      "last_updated_at": "2026-11-24T02:27:27.366-06:00",
+      "updated_at": "2026-11-24T02:27:27.366-06:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "issuer": {
+        "summary": "issued by IBM SkillsBuild",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "0a606914-fb59-4b71-beb6-c10e19ca726d",
+              "name": "IBM SkillsBuild",
+              "url": "https://www.credly.com/api/v1/organizations/0a606914-fb59-4b71-beb6-c10e19ca726d",
+              "vanity_url": "https://www.credly.com/org/ibm-skillsbuild",
+              "internationalize_badge_templates": false,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/IBMImpact",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "1ab84a5d-63f5-480f-a3c7-c350132f3ccf",
+        "description": "This credential earner demonstrates foundational knowledge of artificial intelligence. The individual can describe how AI works; explain AI concepts, forms, and enabling technologies; weigh the benefits and risks of AI; discuss principles of AI ethics; and recognize applications of AI in everyday life and work and across industries. The earner has practiced using AI to help solve data challenges and interacted with AI interfaces to create and refine simple business solutions.",
+        "global_activity_url": "https://skillsbuild.org",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "AI Literacy",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "ai-literacy",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": false,
+        "updated_at": "2025-07-16T14:31:48.349-05:00",
+        "level": "Foundational",
+        "time_to_earn": "Hours",
+        "cost": "Free",
+        "type_category": "Learning",
+        "image": {
+          "id": "bc70837c-99ae-499d-a31d-2a7be79095e6",
+          "url": "https://images.credly.com/images/bc70837c-99ae-499d-a31d-2a7be79095e6/BadgeEmblem_AILiteracy.png"
+        },
+        "image_url": "https://images.credly.com/images/bc70837c-99ae-499d-a31d-2a7be79095e6/BadgeEmblem_AILiteracy.png",
+        "url": "https://www.credly.com/org/ibm-skillsbuild/badge/ai-literacy",
+        "owner_vanity_slug": "ibm",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by IBM SkillsBuild",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "0a606914-fb59-4b71-beb6-c10e19ca726d",
+                "name": "IBM SkillsBuild",
+                "url": "https://www.credly.com/api/v1/organizations/0a606914-fb59-4b71-beb6-c10e19ca726d",
+                "vanity_url": "https://www.credly.com/org/ibm-skillsbuild",
+                "internationalize_badge_templates": false,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/IBMImpact",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "08044661-f3f6-4111-8c53-dd18a1ee4410",
+            "name": "Kepner-Tregoe Thought Leader - Coach",
+            "image": {
+              "id": "cb7329f5-89f3-4d75-a79c-f874d3bb9d9f",
+              "url": "https://images.credly.com/images/cb7329f5-89f3-4d75-a79c-f874d3bb9d9f/image.png"
+            },
+            "image_url": "https://images.credly.com/images/cb7329f5-89f3-4d75-a79c-f874d3bb9d9f/image.png",
+            "updated_at": "2022-11-10T22:15:40.172Z",
+            "url": "https://www.credly.com/org/ibm/badge/kepner-tregoe-thought-leader-coach"
+          },
+          {
+            "id": "3d17b5ab-0e7f-4c62-9b3a-911817e1d5e2",
+            "name": "Kepner-Tregoe Practitioner - Expert",
+            "image": {
+              "id": "c9d0f8ca-a71f-47de-a71a-94eb0c9c6612",
+              "url": "https://images.credly.com/images/c9d0f8ca-a71f-47de-a71a-94eb0c9c6612/image.png"
+            },
+            "image_url": "https://images.credly.com/images/c9d0f8ca-a71f-47de-a71a-94eb0c9c6612/image.png",
+            "updated_at": "2022-11-10T22:08:02.306Z",
+            "url": "https://www.credly.com/org/ibm/badge/kepner-tregoe-practitioner-expert"
+          },
+          {
+            "id": "3dfee891-aad9-4890-856d-d7c1472b7a4e",
+            "name": "Build an AI Agent",
+            "image": {
+              "id": "d8f30e8e-4c24-42e8-bb15-b106bb082614",
+              "url": "https://images.credly.com/images/d8f30e8e-4c24-42e8-bb15-b106bb082614/BadgeEmblem_BuildAnAIAgent.png"
+            },
+            "image_url": "https://images.credly.com/images/d8f30e8e-4c24-42e8-bb15-b106bb082614/BadgeEmblem_BuildAnAIAgent.png",
+            "updated_at": "2025-07-10T14:18:35.380Z",
+            "url": "https://www.credly.com/org/ibm/badge/build-an-ai-agent"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "80fbb5cd-a99a-43ec-b606-524ddb061db5",
+            "activity_type": "Assessment",
+            "required_badge_template_id": null,
+            "title": "Pass the end-of-module quizzes with a score of 80% or higher.",
+            "url": null
+          },
+          {
+            "id": "0e59fc50-cce9-4c77-a37c-f2622aa941ca",
+            "activity_type": "Member",
+            "required_badge_template_id": null,
+            "title": "This digital credential is available to registered users of IBM SkillsBuild:",
+            "url": null
+          },
+          {
+            "id": "db2687c1-c1d6-46cd-8ea2-086d9b27d139",
+            "activity_type": "Other",
+            "required_badge_template_id": null,
+            "title": "Adult learners (age 18+) can complete the learning here.",
+            "url": "http://ibm.biz/BdeReN"
+          },
+          {
+            "id": "8225d47d-46c6-4ab7-aec4-c6ac333cf4af",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Complete AI Literacy, a prescribed set of modules designed by IBM.",
+            "url": null
+          },
+          {
+            "id": "e3785d0e-d34a-4d1b-a824-2485ce208340",
+            "activity_type": "Other",
+            "required_badge_template_id": null,
+            "title": "High school students and educators can complete the learning here.",
+            "url": "http://ibm.biz/BdeRe7"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "5ab7974f-90ec-4f24-aaf8-2117eed42a88",
+            "name": "AI Capabilities and Limitations",
+            "vanity_slug": "ai-capabilities-and-limitations",
+            "canonical": false
+          },
+          {
+            "id": "fda9eb69-5218-4fe0-8a1f-4ab3bf8bacb6",
+            "name": "AI Ethics",
+            "vanity_slug": "ai-ethics",
+            "canonical": true
+          },
+          {
+            "id": "25c9c074-f4e3-4ae0-882f-e14f6383d0ef",
+            "name": "AI Literacy",
+            "vanity_slug": "ai-literacy",
+            "canonical": false
+          },
+          {
+            "id": "0da51e7f-1a8a-4f4f-905f-d09e7fc0d2a0",
+            "name": "AI Prompt Writing",
+            "vanity_slug": "ai-prompt-writing",
+            "canonical": false
+          },
+          {
+            "id": "b50afc22-4bb7-48c1-83ff-631749c20dbf",
+            "name": "Applications of AI",
+            "vanity_slug": "applications-of-ai",
+            "canonical": false
+          },
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "d0d0d861-000a-409f-b851-1a87cbff258b",
+            "name": "Bias Detection and Mitigation",
+            "vanity_slug": "bias-detection-and-mitigation",
+            "canonical": false
+          },
+          {
+            "id": "3719ba0f-e92f-4326-a44b-b715537f063f",
+            "name": "Collaboration with AI Assistants",
+            "vanity_slug": "collaboration-with-ai-assistants",
+            "canonical": false
+          },
+          {
+            "id": "80b56616-5c4f-40dd-be20-50562a562f83",
+            "name": "Critical Thinking",
+            "vanity_slug": "critical-thinking",
+            "canonical": true
+          },
+          {
+            "id": "a9a32004-d2a7-482f-ab36-acf296c35605",
+            "name": "Data Literacy",
+            "vanity_slug": "data-literacy",
+            "canonical": true
+          },
+          {
+            "id": "d7727e30-86a3-40b0-9c3b-b85f90e1f415",
+            "name": "Decision Making",
+            "vanity_slug": "decision-making",
+            "canonical": true
+          },
+          {
+            "id": "151fc331-458e-4ccc-808d-44b8cb34b29d",
+            "name": "Generative AI Use",
+            "vanity_slug": "generative-ai-use",
+            "canonical": false
+          },
+          {
+            "id": "87881db1-3018-49fa-a226-766f19bf4ca6",
+            "name": "Interacting with AI",
+            "vanity_slug": "interacting-with-ai",
+            "canonical": false
+          },
+          {
+            "id": "62ac5ebf-aaef-4956-8f13-a2c1b043511d",
+            "name": "PWID-B1024900",
+            "vanity_slug": "pwid-b1024900",
+            "canonical": false
+          },
+          {
+            "id": "9860888a-1b28-40f7-940c-6c2bf230ce3f",
+            "name": "Pattern Recognition",
+            "vanity_slug": "pattern-recognition",
+            "canonical": true
+          },
+          {
+            "id": "1dd01a52-63fa-4e16-9a8b-3e1cc25e85f0",
+            "name": "Problem Solving",
+            "vanity_slug": "problem-solving",
+            "canonical": true
+          },
+          {
+            "id": "0742f381-453f-4b9e-9ccd-a82a5b8999fd",
+            "name": "Responsible AI",
+            "vanity_slug": "responsible-ai",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "bc70837c-99ae-499d-a31d-2a7be79095e6",
+        "url": "https://images.credly.com/images/bc70837c-99ae-499d-a31d-2a7be79095e6/BadgeEmblem_AILiteracy.png"
+      },
+      "image_url": "https://images.credly.com/images/bc70837c-99ae-499d-a31d-2a7be79095e6/BadgeEmblem_AILiteracy.png",
+      "evidence": []
+    },
+    {
+      "id": "6a83a169-e055-4b15-89fa-6fe6cc000104",
+      "expires_at_date": null,
+      "issued_at_date": "2026-11-24",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-11-24T04:11:57.219-06:00",
+      "expires_at": null,
+      "issued_at": "2026-11-24T04:11:57.000-06:00",
+      "last_updated_at": "2026-11-24T04:11:57.271-06:00",
+      "updated_at": "2026-11-24T04:11:57.271-06:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "6ce6f48a-9e5f-4575-bfbe-da88d8b7266e",
+        "description": "This course is offered through Coursera, which is an ACE Authorized Instructional Platform. The certificate objective is to cover Python programming, Git and GitHub, IT automation, configuration management, and cloud computing through hands-on labs and real-world projects. This is an advanced, online program designed for learners with prior IT experience who want to expand their skills into automation and scripting.",
+        "global_activity_url": "https://www.acenet.edu/National-Guide/Pages/Course.aspx?cid=7f2f786f-84a3-f011-bbd3-6045bd0a9dd8&oid=49ddc095-0bdc-ea11-a813-000d3a33232a",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Google IT Automation with Python Professional Certificate(v.1)",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-it-automation-with-python-professional-certi.2",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T08:59:19.176-05:00",
+        "level": "Foundational",
+        "time_to_earn": "Months",
+        "cost": null,
+        "type_category": "Validation",
+        "language": "en",
+        "image": {
+          "id": "a0d0b1f3-8d86-4341-a49d-201a322d633e",
+          "url": "https://images.credly.com/images/a0d0b1f3-8d86-4341-a49d-201a322d633e/blob"
+        },
+        "image_url": "https://images.credly.com/images/a0d0b1f3-8d86-4341-a49d-201a322d633e/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-it-automation-with-python-professional-certi.2",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [],
+        "alignments": [
+          {
+            "id": "5f810ad6-012b-421c-9660-755757edca04",
+            "name": "European Higher Education Requirements",
+            "url": "https://www.fibaa.org/en/accreditation-certification/certification-of-continuing-education-courses/",
+            "description": "Higher Education Institutions within the European Higher Education Area are obligated to recognize prior learning and non-formal learning experience, accepting up to a certain amount from non-university modules, provided there are no major differences in learning outcomes. Specific acceptance and applicability may vary by institution."
+          },
+          {
+            "id": "d13d6d2f-4ca9-4ca0-9d74-67888b17ec43",
+            "name": "ECTS Endorsement Level, Credit Hours & Workload",
+            "url": "https://www.coursera.support/s/article/learner-000002117-ECTS-credit-recommendation-FAQs?language=en_US",
+            "description": "The learning outcomes and skills acquired can be recognized as modules in subsequent educational courses, with a recommendation for recognition at EQF levels 5 and 6 for their designated ECTS credits. This certificate includes a workload of approximately 113 learning hours, providing a comprehensive learning experience."
+          }
+        ],
+        "badge_template_activities": [
+          {
+            "id": "e7468d08-1acf-407f-b2a2-8401cac1b5fd",
+            "activity_type": "Education Experience",
+            "required_badge_template_id": null,
+            "title": "Instructional strategies include: audio visual materials, computer-based training.",
+            "url": null
+          },
+          {
+            "id": "57d28469-f74b-4062-b074-ce9770bb4e85",
+            "activity_type": "Assessment",
+            "required_badge_template_id": null,
+            "title": "The methods of assessment include quizzes, peer review graded projects with rubric and more with a minimum passing score of 80%.",
+            "url": null
+          }
+        ],
+        "endorsements": [
+          {
+            "id": "24403286-6573-4969-97f7-06191747efde",
+            "description": "This credential has been successfully certified by the Foundation for International Business Administration Accreditation and is recommended for recognition of up to 5 ECTS credits. For more information about FIBAA, visit www.fibaa.org.",
+            "url": "https://www.fibaa.org/",
+            "endorser": {
+              "id": "23620230-6ea2-4853-8d1b-f75b3cdc9a79",
+              "url": "https://www.credly.com/org/fibba",
+              "name": "FIBAA",
+              "image": {
+                "id": "489cee36-ad88-4819-887a-b47ef3c39064",
+                "url": "https://images.credly.com/images/489cee36-ad88-4819-887a-b47ef3c39064/blob.png"
+              },
+              "image_url": "https://images.credly.com/images/489cee36-ad88-4819-887a-b47ef3c39064/blob.png"
+            }
+          },
+          {
+            "id": "cfc4bf8c-fadb-49cf-9d12-1dfa2ceecdce",
+            "description": "This credential has been successfully evaluated by the American Council on Education for college credit. It is recommended for a total of 16 college credits. For more information about ACE Learning Evaluations, visit www.acenet.edu.",
+            "url": "https://www.acenet.edu/National-Guide/Pages/Course.aspx?cid=7f2f786f-84a3-f011-bbd3-6045bd0a9dd8&oid=49ddc095-0bdc-ea11-a813-000d3a33232a",
+            "endorser": {
+              "id": "775db26b-6444-410d-b704-ac99df9cdb00",
+              "url": "https://www.credly.com/org/american-council-on-education-credit",
+              "name": "American Council on Education",
+              "image": {
+                "id": "caa9de8d-f0eb-4d64-ae5a-94f31e588ebb",
+                "url": "https://images.credly.com/images/caa9de8d-f0eb-4d64-ae5a-94f31e588ebb/blob"
+              },
+              "image_url": "https://images.credly.com/images/caa9de8d-f0eb-4d64-ae5a-94f31e588ebb/blob"
+            }
+          }
+        ],
+        "skills": [
+          {
+            "id": "a9865ca5-bf4f-4b94-98e5-af0243f09144",
+            "name": "Cloud Technologies",
+            "vanity_slug": "cloud-technologies",
+            "canonical": false
+          },
+          {
+            "id": "601b1f44-e35f-473c-b18a-9494b19c943b",
+            "name": "Introduction To Computer Programming",
+            "vanity_slug": "introduction-to-computer-programming",
+            "canonical": false
+          },
+          {
+            "id": "cd9f13d8-be06-4600-b248-0d1a05fee85c",
+            "name": "Introduction To Operating Systems",
+            "vanity_slug": "introduction-to-operating-systems",
+            "canonical": false
+          },
+          {
+            "id": "a19b397b-d1cd-4b46-9b8b-0841cafdb2f2",
+            "name": "Introduction To Python Programming",
+            "vanity_slug": "introduction-to-python-programming",
+            "canonical": false
+          },
+          {
+            "id": "113cd416-87dc-49e2-856f-7901a26b829d",
+            "name": "Software Development Using Python",
+            "vanity_slug": "software-development-using-python",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "a0d0b1f3-8d86-4341-a49d-201a322d633e",
+        "url": "https://images.credly.com/images/a0d0b1f3-8d86-4341-a49d-201a322d633e/blob"
+      },
+      "image_url": "https://images.credly.com/images/a0d0b1f3-8d86-4341-a49d-201a322d633e/blob",
+      "evidence": []
+    },
+    {
+      "id": "5027846b-54ef-4371-830f-7d7f4779c420",
+      "expires_at_date": null,
+      "issued_at_date": "2026-11-21",
+      "issued_to": "ABDUL UTHWAL",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-11-21T11:55:12.184-06:00",
+      "expires_at": null,
+      "issued_at": "2026-11-21T11:51:09.000-06:00",
+      "last_updated_at": "2026-11-21T11:55:12.184-06:00",
+      "updated_at": "2026-11-21T11:55:12.186-06:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": false,
+      "issuer": {
+        "summary": "issued by Amazon Web Services Training and Certification",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "7b741b5c-231d-4925-8041-c64b6846f1c8",
+              "name": "Amazon Web Services Training and Certification",
+              "url": "https://www.credly.com/api/v1/organizations/7b741b5c-231d-4925-8041-c64b6846f1c8",
+              "vanity_url": "https://www.credly.com/org/amazon-web-services",
+              "internationalize_badge_templates": false,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/awscloud",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "c65a2b11-7b05-4534-8316-a518592f3790",
+        "description": "Earners of this badge have completed the Introduction to Generative Artificial Intelligence training and achieved the required scores on the post-course assessment. They have shown a fundamental understanding in generative artificial intelligence (AI) concepts, and demonstrated the ability to define foundation models, discuss generative AI use cases.",
+        "global_activity_url": "https://aws.amazon.com/education/awseducate/",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "AWS Educate Introduction to Generative AI - Training Badge",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "aws-educate-introduction-to-generative-ai-training-",
+        "show_badge_lmi": true,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": false,
+        "updated_at": "2025-09-19T08:48:31.565-05:00",
+        "level": null,
+        "time_to_earn": "N/A",
+        "cost": "N/A",
+        "type_category": "Learning",
+        "image": {
+          "id": "e50c657a-edd9-4c93-b1cf-2b6634b54abf",
+          "url": "https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob"
+        },
+        "image_url": "https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob",
+        "url": "https://www.credly.com/org/amazon-web-services/badge/aws-educate-introduction-to-generative-ai-training-",
+        "owner_vanity_slug": "amazon-web-services",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Amazon Web Services Training and Certification",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "7b741b5c-231d-4925-8041-c64b6846f1c8",
+                "name": "Amazon Web Services Training and Certification",
+                "url": "https://www.credly.com/api/v1/organizations/7b741b5c-231d-4925-8041-c64b6846f1c8",
+                "vanity_url": "https://www.credly.com/org/amazon-web-services",
+                "internationalize_badge_templates": false,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/awscloud",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "78d35f99-df4d-4321-a4fb-2fc4ee9e5fb3",
+            "name": "AWS Cloud Quest: Machine Learning - Training Badge",
+            "image": {
+              "id": "0bbd6fa0-937a-4933-9581-d25dd860bb33",
+              "url": "https://images.credly.com/images/0bbd6fa0-937a-4933-9581-d25dd860bb33/blob"
+            },
+            "image_url": "https://images.credly.com/images/0bbd6fa0-937a-4933-9581-d25dd860bb33/blob",
+            "updated_at": "2025-09-19T15:21:04.040Z",
+            "url": "https://www.credly.com/org/amazon-web-services/badge/aws-cloud-quest-machine-learning-training-badge"
+          },
+          {
+            "id": "0880e95f-8e66-40c6-a79f-ba0d57d0e666",
+            "name": "AWS Educate Machine Learning Foundations - Training Badge",
+            "image": {
+              "id": "247efe36-9fa6-4209-ad56-0fd522283872",
+              "url": "https://images.credly.com/images/247efe36-9fa6-4209-ad56-0fd522283872/blob"
+            },
+            "image_url": "https://images.credly.com/images/247efe36-9fa6-4209-ad56-0fd522283872/blob",
+            "updated_at": "2025-09-19T13:49:29.708Z",
+            "url": "https://www.credly.com/org/amazon-web-services/badge/aws-educate-machine-learning-foundations-training-b"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "2cc4c822-0ecf-414d-aafd-2c153deaf0c2",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully pass the AWS Educate Introduction to Generative AI assessment.",
+            "url": "https://awseducate.instructure.com/courses/1108"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "89e51f17-a396-4819-8e0d-e0eb64e8cc5f",
+            "name": "AI",
+            "vanity_slug": "ai",
+            "canonical": false
+          },
+          {
+            "id": "616959fd-b8d6-433c-9572-cdaca0ea1a9e",
+            "name": "AI and ML on AWS - Foundational",
+            "vanity_slug": "ai-and-ml-on-aws-foundational",
+            "canonical": false
+          },
+          {
+            "id": "918edc32-0894-4957-a91f-d96300b8b8d3",
+            "name": "AWS Cloud",
+            "vanity_slug": "aws-cloud",
+            "canonical": false
+          },
+          {
+            "id": "71fefbab-eb2d-46bd-add8-18eb5c6ae51e",
+            "name": "Amazon Web Services (AWS)",
+            "vanity_slug": "amazon-web-services-aws",
+            "canonical": true
+          }
+        ]
+      },
+      "image": {
+        "id": "e50c657a-edd9-4c93-b1cf-2b6634b54abf",
+        "url": "https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob"
+      },
+      "image_url": "https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob",
+      "evidence": []
+    },
+    {
+      "id": "f6401e82-f3d6-4767-b885-de2f9a14c8d5",
+      "expires_at_date": null,
+      "issued_at_date": "2026-11-21",
+      "issued_to": "ABDUL SAMI UTHWAL",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-11-21T13:38:52.381-06:00",
+      "expires_at": null,
+      "issued_at": "2026-11-21T13:36:58.000-06:00",
+      "last_updated_at": "2026-11-21T13:38:52.381-06:00",
+      "updated_at": "2026-11-21T13:38:52.382-06:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "issuer": {
+        "summary": "issued by IBM SkillsBuild",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "0a606914-fb59-4b71-beb6-c10e19ca726d",
+              "name": "IBM SkillsBuild",
+              "url": "https://www.credly.com/api/v1/organizations/0a606914-fb59-4b71-beb6-c10e19ca726d",
+              "vanity_url": "https://www.credly.com/org/ibm-skillsbuild",
+              "internationalize_badge_templates": false,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/IBMImpact",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "de177825-6232-49e8-8a00-77f740783b06",
+        "description": "This credential earner has an understanding of foundational concepts of generative AI. The individual can explain AI ethics as they relate to generative AI and locate information about risks and remedies in the IBM Risk Atlas. The earner can use large language models in practical scenarios such as customer service and content creation, with a focus on guiding IBM Granite models effectively.",
+        "global_activity_url": "https://skillsbuild.org",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Getting Started with Generative AI",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "getting-started-with-generative-ai",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": false,
+        "updated_at": "2025-09-23T06:42:10.777-05:00",
+        "level": "Foundational",
+        "time_to_earn": "Hours",
+        "cost": "Free",
+        "type_category": "Learning",
+        "image": {
+          "id": "0889a0f2-f9c7-41db-bc68-b2e7f7dd0238",
+          "url": "https://images.credly.com/images/0889a0f2-f9c7-41db-bc68-b2e7f7dd0238/BadgeEmblem_GettingStartedWithGenerativeAI.png"
+        },
+        "image_url": "https://images.credly.com/images/0889a0f2-f9c7-41db-bc68-b2e7f7dd0238/BadgeEmblem_GettingStartedWithGenerativeAI.png",
+        "url": "https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-generative-ai",
+        "owner_vanity_slug": "ibm",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by IBM SkillsBuild",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "0a606914-fb59-4b71-beb6-c10e19ca726d",
+                "name": "IBM SkillsBuild",
+                "url": "https://www.credly.com/api/v1/organizations/0a606914-fb59-4b71-beb6-c10e19ca726d",
+                "vanity_url": "https://www.credly.com/org/ibm-skillsbuild",
+                "internationalize_badge_templates": false,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/IBMImpact",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "c46f198f-e887-4774-a725-ee3945aec254",
+            "name": "Code Generation and Optimization Using IBM Granite",
+            "image": {
+              "id": "e42ec4cf-c794-4f16-b6f1-c86db7e905cf",
+              "url": "https://images.credly.com/images/e42ec4cf-c794-4f16-b6f1-c86db7e905cf/BadgeEmblem_CodeGenerationAndOptimizationUsingIBMGranite.png"
+            },
+            "image_url": "https://images.credly.com/images/e42ec4cf-c794-4f16-b6f1-c86db7e905cf/BadgeEmblem_CodeGenerationAndOptimizationUsingIBMGranite.png",
+            "updated_at": "2024-12-20T12:15:38.140Z",
+            "url": "https://www.credly.com/org/ibm/badge/code-generation-and-optimization-using-ibm-granite"
+          },
+          {
+            "id": "63a43d9d-070a-478f-88cf-702b1fa48a2a",
+            "name": "Data Classification and Summarization Using IBM Granite",
+            "image": {
+              "id": "40a652a3-d423-4874-a16d-31a5695c9dc1",
+              "url": "https://images.credly.com/images/40a652a3-d423-4874-a16d-31a5695c9dc1/BadgeEmblem_DataClassificationAndSummarizationUsingIBMGranite.png"
+            },
+            "image_url": "https://images.credly.com/images/40a652a3-d423-4874-a16d-31a5695c9dc1/BadgeEmblem_DataClassificationAndSummarizationUsingIBMGranite.png",
+            "updated_at": "2024-12-29T17:43:40.487Z",
+            "url": "https://www.credly.com/org/ibm/badge/data-classification-and-summarization-using-ibm-gra"
+          },
+          {
+            "id": "3dfee891-aad9-4890-856d-d7c1472b7a4e",
+            "name": "Build an AI Agent",
+            "image": {
+              "id": "d8f30e8e-4c24-42e8-bb15-b106bb082614",
+              "url": "https://images.credly.com/images/d8f30e8e-4c24-42e8-bb15-b106bb082614/BadgeEmblem_BuildAnAIAgent.png"
+            },
+            "image_url": "https://images.credly.com/images/d8f30e8e-4c24-42e8-bb15-b106bb082614/BadgeEmblem_BuildAnAIAgent.png",
+            "updated_at": "2025-07-10T14:18:35.380Z",
+            "url": "https://www.credly.com/org/ibm/badge/build-an-ai-agent"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "49fe3c07-1f08-4ff8-9a20-0108d7b9c781",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Complete Getting Started with Generative AI, a prescribed set of modules designed by IBM.",
+            "url": null
+          },
+          {
+            "id": "e554c7e2-77ef-481f-a53a-1cdebd650953",
+            "activity_type": "Member",
+            "required_badge_template_id": null,
+            "title": "This digital credential is available to learners registered with an organization implementing an IBM SkillsBuild program.",
+            "url": null
+          },
+          {
+            "id": "2038813c-4b4b-496c-ac1a-510cb293137c",
+            "activity_type": "Assessment",
+            "required_badge_template_id": null,
+            "title": "Pass the assessments with a score of 80% or higher.",
+            "url": null
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "fda9eb69-5218-4fe0-8a1f-4ab3bf8bacb6",
+            "name": "AI Ethics",
+            "vanity_slug": "ai-ethics",
+            "canonical": true
+          },
+          {
+            "id": "2af08805-c424-4134-ad10-83b6c71db48f",
+            "name": "AI Prompting Techniques",
+            "vanity_slug": "ai-prompting-techniques",
+            "canonical": false
+          },
+          {
+            "id": "ff5881e1-438e-4a51-bb96-48dfa5020789",
+            "name": "Analytical Thinking",
+            "vanity_slug": "analytical-thinking",
+            "canonical": false
+          },
+          {
+            "id": "ce81c19f-f223-4de7-88d4-4604ec817203",
+            "name": "Generative AI",
+            "vanity_slug": "generative-ai",
+            "canonical": true
+          },
+          {
+            "id": "c2f1f260-f861-403d-8edc-9665e5cd949e",
+            "name": "IBM AI Risk Atlas",
+            "vanity_slug": "ibm-ai-risk-atlas",
+            "canonical": false
+          },
+          {
+            "id": "97072ef8-4d06-4253-ad10-ff676308882a",
+            "name": "IBM Granite",
+            "vanity_slug": "ibm-granite",
+            "canonical": false
+          },
+          {
+            "id": "2487366a-a9bb-4186-a3d5-2b2640d538a3",
+            "name": "Large Language Models",
+            "vanity_slug": "large-language-models",
+            "canonical": false
+          },
+          {
+            "id": "c8552e8a-0c43-49b1-9d10-eaab2f8b5e59",
+            "name": "Manage Risk",
+            "vanity_slug": "manage-risk",
+            "canonical": false
+          },
+          {
+            "id": "bb68771c-2fb2-44e3-91a5-01dc4d811046",
+            "name": "PWID-B1036800",
+            "vanity_slug": "pwid-b1036800",
+            "canonical": false
+          },
+          {
+            "id": "1dd01a52-63fa-4e16-9a8b-3e1cc25e85f0",
+            "name": "Problem Solving",
+            "vanity_slug": "problem-solving",
+            "canonical": true
+          }
+        ]
+      },
+      "image": {
+        "id": "0889a0f2-f9c7-41db-bc68-b2e7f7dd0238",
+        "url": "https://images.credly.com/images/0889a0f2-f9c7-41db-bc68-b2e7f7dd0238/BadgeEmblem_GettingStartedWithGenerativeAI.png"
+      },
+      "image_url": "https://images.credly.com/images/0889a0f2-f9c7-41db-bc68-b2e7f7dd0238/BadgeEmblem_GettingStartedWithGenerativeAI.png",
+      "evidence": []
+    },
+    {
+      "id": "d1554165-2600-4bed-b446-8149cdaf0985",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-14",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-14T05:29:10.171-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-14T05:29:10.000-05:00",
+      "last_updated_at": "2026-08-14T05:29:10.223-05:00",
+      "updated_at": "2026-08-14T05:29:10.223-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "92e66480-a148-4ab5-be1c-d6bd04ff3303",
+        "description": "This course is offered through Coursera, which is an ACE Authorized Instructional Platform. The course objective is to build on data analytics skills and experience to take one's career to the next level. It is designed for graduates of the Google Data Analytics Certificate or people with equivalent data analytics experience.",
+        "global_activity_url": "https://www.acenet.edu/National-Guide/Pages/Course.aspx?cid=63da457d-4dc5-f011-bbd3-6045bd003e28&oid=49ddc095-0bdc-ea11-a813-000d3a33232a",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Google Advanced Data Analytics Professional Certificate(v.2)",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-advanced-data-analytics-professional-certifi.1",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T08:57:46.969-05:00",
+        "level": "Foundational",
+        "time_to_earn": "Months",
+        "cost": null,
+        "type_category": "Validation",
+        "language": "en",
+        "image": {
+          "id": "e2e7a640-97e5-4bfa-86d6-616b50ac72af",
+          "url": "https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob"
+        },
+        "image_url": "https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-advanced-data-analytics-professional-certifi.1",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "0e76b53a-40af-414b-864c-9ae4b9b4b3d9",
+            "name": "Google Digital Marketing & E-commerce Professional Certificate(v.2)",
+            "image": {
+              "id": "88d946d8-1850-43a5-a1b6-d4ce600cecb0",
+              "url": "https://images.credly.com/images/88d946d8-1850-43a5-a1b6-d4ce600cecb0/blob"
+            },
+            "image_url": "https://images.credly.com/images/88d946d8-1850-43a5-a1b6-d4ce600cecb0/blob",
+            "updated_at": "2026-09-30T13:49:58.595Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-digital-marketing-e-commerce-professional-ce.2"
+          },
+          {
+            "id": "2a518791-f859-4461-be33-02c4f3b0f5e9",
+            "name": "Google Cybersecurity Professional Certificate(v.2)",
+            "image": {
+              "id": "ddcc63a4-8ee9-42ef-8a68-cb7e39cfbfef",
+              "url": "https://images.credly.com/images/ddcc63a4-8ee9-42ef-8a68-cb7e39cfbfef/blob"
+            },
+            "image_url": "https://images.credly.com/images/ddcc63a4-8ee9-42ef-8a68-cb7e39cfbfef/blob",
+            "updated_at": "2026-09-30T13:52:38.403Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-cybersecurity-professional-certificate-v-2"
+          },
+          {
+            "id": "740c6803-e716-4f4b-9e0b-9c1de5071142",
+            "name": "Google Project Management Professional Certificate(v.3)",
+            "image": {
+              "id": "111b3ac7-c140-46e4-9c56-49689a7c71e6",
+              "url": "https://images.credly.com/images/111b3ac7-c140-46e4-9c56-49689a7c71e6/blob"
+            },
+            "image_url": "https://images.credly.com/images/111b3ac7-c140-46e4-9c56-49689a7c71e6/blob",
+            "updated_at": "2026-09-30T13:51:41.069Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-project-management-professional-certificate-.2"
+          }
+        ],
+        "alignments": [
+          {
+            "id": "a6bb247f-a6a6-4756-9cc4-07e60cd95d53",
+            "name": "ECTS Endorsement Level, Credit Hours & Workload",
+            "url": "https://www.coursera.support/s/article/learner-000002117-ECTS-credit-recommendation-FAQs?language=en_US",
+            "description": "The learning outcomes and skills acquired can be recognized as modules in subsequent educational courses, with a recommendation for recognition at EQF levels 6 and 7 for their designated ECTS credits. This certificate includes a workload of approximately 205 learning hours, providing a comprehensive learning experience."
+          },
+          {
+            "id": "da418155-0c77-410f-b886-d130d9d7e821",
+            "name": "European Higher Education Requirements",
+            "url": "https://www.fibaa.org/en/accreditation-certification/certification-of-continuing-education-courses/",
+            "description": "Higher Education Institutions within the European Higher Education Area are obligated to recognize prior learning and non-formal learning experience, accepting up to a certain amount from non-university modules, provided there are no major differences in learning outcomes. Specific acceptance and applicability may vary by institution."
+          }
+        ],
+        "badge_template_activities": [
+          {
+            "id": "5baddd08-8638-4c3e-acf0-15d026d73989",
+            "activity_type": "Education Experience",
+            "required_badge_template_id": null,
+            "title": "Instructional strategies include: audio visual materials, computer-based training.",
+            "url": null
+          },
+          {
+            "id": "4e5aa135-dfd5-4f13-b39c-c0f96fd169ce",
+            "activity_type": "Assessment",
+            "required_badge_template_id": null,
+            "title": "The methods of assessment include quizzes, peer review graded projects with rubric and more with a minimum passing score of 80%.",
+            "url": null
+          }
+        ],
+        "endorsements": [
+          {
+            "id": "8a87c755-004a-432e-8969-48e84b628a90",
+            "description": "This credential has been successfully evaluated by the American Council on Education for college credit. It is recommended for a total of 10 college credits. For more information about ACE Learning Evaluations, visit www.acenet.edu.",
+            "url": "https://www.acenet.edu/National-Guide/Pages/Course.aspx?cid=63da457d-4dc5-f011-bbd3-6045bd003e28&oid=49ddc095-0bdc-ea11-a813-000d3a33232a",
+            "endorser": {
+              "id": "775db26b-6444-410d-b704-ac99df9cdb00",
+              "url": "https://www.credly.com/org/american-council-on-education-credit",
+              "name": "American Council on Education",
+              "image": {
+                "id": "caa9de8d-f0eb-4d64-ae5a-94f31e588ebb",
+                "url": "https://images.credly.com/images/caa9de8d-f0eb-4d64-ae5a-94f31e588ebb/blob"
+              },
+              "image_url": "https://images.credly.com/images/caa9de8d-f0eb-4d64-ae5a-94f31e588ebb/blob"
+            }
+          },
+          {
+            "id": "6a79f860-9a51-4ff3-a566-25125a4ccb01",
+            "description": "This credential has been successfully certified by the Foundation for International Business Administration Accreditation and is recommended for recognition of up to 8 ECTS credits. For more information about FIBAA, visit www.fibaa.org.",
+            "url": "https://www.fibaa.org/",
+            "endorser": {
+              "id": "23620230-6ea2-4853-8d1b-f75b3cdc9a79",
+              "url": "https://www.credly.com/org/fibba",
+              "name": "FIBAA",
+              "image": {
+                "id": "489cee36-ad88-4819-887a-b47ef3c39064",
+                "url": "https://images.credly.com/images/489cee36-ad88-4819-887a-b47ef3c39064/blob.png"
+              },
+              "image_url": "https://images.credly.com/images/489cee36-ad88-4819-887a-b47ef3c39064/blob.png"
+            }
+          }
+        ],
+        "skills": [
+          {
+            "id": "95a22930-00cc-451a-a672-dc32be7d09d2",
+            "name": "Advanced Analytics",
+            "vanity_slug": "advanced-analytics",
+            "canonical": false
+          },
+          {
+            "id": "4344eb28-e6ba-45e3-92c7-8a0899567e7a",
+            "name": "Applied Machine Learning",
+            "vanity_slug": "applied-machine-learning",
+            "canonical": true
+          },
+          {
+            "id": "b7264bca-61a9-4c8c-a60b-a9fdae5b6dda",
+            "name": "Data Cleansing",
+            "vanity_slug": "data-cleansing",
+            "canonical": true
+          },
+          {
+            "id": "e6796d03-664f-4b0f-9b6a-3bd5416ae700",
+            "name": "Data Structures",
+            "vanity_slug": "data-structures",
+            "canonical": true
+          },
+          {
+            "id": "8da1a6ff-e5a9-4f50-a03c-2caef274a8db",
+            "name": "Data-Driven Decision-Making",
+            "vanity_slug": "data-driven-decision-making",
+            "canonical": false
+          },
+          {
+            "id": "8c31d55a-38bc-4045-8ca0-c764e203d13b",
+            "name": "Decision Tree Learning",
+            "vanity_slug": "decision-tree-learning",
+            "canonical": true
+          },
+          {
+            "id": "9c4c3f99-a645-4a86-bf1b-fbfa0cd4e80b",
+            "name": "Descriptive Statistics",
+            "vanity_slug": "descriptive-statistics",
+            "canonical": true
+          },
+          {
+            "id": "c1959655-868a-49d3-94a2-20e8891b8c9d",
+            "name": "Interactive Data Visualization",
+            "vanity_slug": "interactive-data-visualization",
+            "canonical": false
+          },
+          {
+            "id": "f7e860ca-a2c9-4f04-a575-260b5c5e9d4c",
+            "name": "Interviewing Skills",
+            "vanity_slug": "interviewing-skills",
+            "canonical": true
+          },
+          {
+            "id": "3facd376-a9d9-4a63-b0bb-ec278159a10c",
+            "name": "Logistic Regression",
+            "vanity_slug": "logistic-regression",
+            "canonical": true
+          },
+          {
+            "id": "7f485708-c616-4931-abbf-5201dd8c32af",
+            "name": "NumPy",
+            "vanity_slug": "numpy",
+            "canonical": true
+          },
+          {
+            "id": "4790a993-6d00-43fa-a8c2-d873c97b348e",
+            "name": "Probability & Statistics",
+            "vanity_slug": "probability-statistics.51746ed8",
+            "canonical": false
+          },
+          {
+            "id": "f36e6607-8983-4eb1-aec7-f4a11db46a34",
+            "name": "Probability Distribution",
+            "vanity_slug": "probability-distribution",
+            "canonical": false
+          },
+          {
+            "id": "78052f7a-f2ec-4429-b26f-f251cee3c3e9",
+            "name": "Professional Development",
+            "vanity_slug": "professional-development",
+            "canonical": true
+          },
+          {
+            "id": "19e17277-0b6a-497e-ae61-3f173a71f94a",
+            "name": "Statistical Inference",
+            "vanity_slug": "statistical-inference",
+            "canonical": true
+          },
+          {
+            "id": "e54ae5ea-0848-4b27-8151-d338101b1ba6",
+            "name": "Statistical Methods",
+            "vanity_slug": "statistical-methods",
+            "canonical": false
+          },
+          {
+            "id": "7e165b19-98ff-46e7-bae8-44a105a9396f",
+            "name": "Statistical Modeling",
+            "vanity_slug": "statistical-modeling",
+            "canonical": true
+          },
+          {
+            "id": "bc479ada-b579-4d6e-8a70-11faa7aa65a6",
+            "name": "Statistics",
+            "vanity_slug": "statistics",
+            "canonical": true
+          },
+          {
+            "id": "e8a61d6d-9b96-46ff-97a3-270cee19b71c",
+            "name": "Supervised Learning",
+            "vanity_slug": "supervised-learning",
+            "canonical": false
+          },
+          {
+            "id": "0db2cff8-4198-47fc-9df0-0de3f7269e6f",
+            "name": "Workflow Management",
+            "vanity_slug": "workflow-management",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "e2e7a640-97e5-4bfa-86d6-616b50ac72af",
+        "url": "https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob"
+      },
+      "image_url": "https://images.credly.com/images/e2e7a640-97e5-4bfa-86d6-616b50ac72af/blob",
+      "evidence": []
+    },
+    {
+      "id": "2e23f984-1c07-4f22-81bf-bd6656dd1ac8",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-07",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-07T15:49:49.037-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-07T15:49:48.000-05:00",
+      "last_updated_at": "2026-08-07T15:49:49.070-05:00",
+      "updated_at": "2026-08-07T15:49:49.070-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "f66780a0-7e6f-447c-8a50-1c84ebbb8351",
+        "description": "Those who earn the Google Prompting Essentials Certificate, developed by Google, have demonstrated their competence in designing effective prompts for generative AI. Through hands-on activities and assessments, graduates develop proficiency in prompting principles like evaluation and iteration, using multimodal prompts, and applying advanced techniques like prompt chaining.",
+        "global_activity_url": "https://www.coursera.org",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Google Prompting Essentials",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-prompting-essentials.1",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2025-10-14T13:14:42.382-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": "Learning",
+        "language": "en",
+        "image": {
+          "id": "e5d0c55b-6904-4764-973a-25bd210ccd1a",
+          "url": "https://images.credly.com/images/e5d0c55b-6904-4764-973a-25bd210ccd1a/blob"
+        },
+        "image_url": "https://images.credly.com/images/e5d0c55b-6904-4764-973a-25bd210ccd1a/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-prompting-essentials.1",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "b6e60466-28c5-4d61-b416-c6c5a0e62e0b",
+            "name": "Google Prompting Essentials V1",
+            "image": {
+              "id": "c72688c2-f32f-4f34-862d-a13a7c5f6294",
+              "url": "https://images.credly.com/images/c72688c2-f32f-4f34-862d-a13a7c5f6294/blob"
+            },
+            "image_url": "https://images.credly.com/images/c72688c2-f32f-4f34-862d-a13a7c5f6294/blob",
+            "updated_at": "2025-10-14T18:15:12.109Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-prompting-essentials-v1"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "3c6e7d13-8eb2-47f5-875b-ab4756a928f7",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete Google Prompting Essentials available on Coursera.org with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/google-specializations/ai-essentials-gwg"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "7c34105e-6a84-403f-aab7-d00908844a01",
+            "name": "AI agent design",
+            "vanity_slug": "ai-agent-design",
+            "canonical": false
+          },
+          {
+            "id": "5b4e077b-347d-4944-a064-0bbee7e7490f",
+            "name": "Multimodal Prompting",
+            "vanity_slug": "multimodal-prompting",
+            "canonical": false
+          },
+          {
+            "id": "69c05aaf-24e2-46de-b352-cd572d616ec7",
+            "name": "Prompt Design",
+            "vanity_slug": "prompt-design",
+            "canonical": false
+          },
+          {
+            "id": "14f931c4-4e0c-4e62-b1bd-642f8c7d61fe",
+            "name": "Prompt chaining",
+            "vanity_slug": "prompt-chaining",
+            "canonical": false
+          },
+          {
+            "id": "b9ef1a83-a288-4dc3-af94-0e785cb3645e",
+            "name": "Prompt evaluation and iteration",
+            "vanity_slug": "prompt-evaluation-and-iteration",
+            "canonical": false
+          },
+          {
+            "id": "0742f381-453f-4b9e-9ccd-a82a5b8999fd",
+            "name": "Responsible AI",
+            "vanity_slug": "responsible-ai",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "e5d0c55b-6904-4764-973a-25bd210ccd1a",
+        "url": "https://images.credly.com/images/e5d0c55b-6904-4764-973a-25bd210ccd1a/blob"
+      },
+      "image_url": "https://images.credly.com/images/e5d0c55b-6904-4764-973a-25bd210ccd1a/blob",
+      "evidence": []
+    },
+    {
+      "id": "b15b6f42-cee8-4255-ad99-2c01467bf72f",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-02",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-02T14:47:55.544-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-02T14:45:57.000-05:00",
+      "last_updated_at": "2026-08-02T14:47:55.544-05:00",
+      "updated_at": "2026-08-02T14:47:55.545-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "issuer": {
+        "summary": "issued by Cisco",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "74381078-44ac-4581-8471-36bd1ce495b7",
+              "name": "Cisco",
+              "url": "https://www.credly.com/api/v1/organizations/74381078-44ac-4581-8471-36bd1ce495b7",
+              "vanity_url": "https://www.credly.com/org/cisco",
+              "internationalize_badge_templates": false,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/learningatcisco",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "df533441-2557-4fdc-821d-ea274146301e",
+        "description": "Cisco verifies the earner of this badge successfully completed the Introduction to Data Science course. The holder of this student-level credential has a broad understanding in basic concepts of Data Analytics, Data Engineering, Data Science and AI/ML related job functions. They also have insight into opportunities available for pursuing career in various data roles.",
+        "global_activity_url": "https://www.netacad.com/courses/introduction-data-science",
+        "earn_this_badge_url": "https://www.netacad.com/courses/introduction-data-science",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Introduction to Data Science",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "introduction-to-data-science",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": false,
+        "updated_at": "2024-08-26T12:24:11.763-05:00",
+        "level": "Foundational",
+        "time_to_earn": null,
+        "cost": "Free",
+        "type_category": "Learning",
+        "image": {
+          "id": "b38a42e0-dc58-4ce2-b6c0-28d978e8aaad",
+          "url": "https://images.credly.com/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/image.png"
+        },
+        "image_url": "https://images.credly.com/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/image.png",
+        "url": "https://www.credly.com/org/cisco/badge/introduction-to-data-science",
+        "owner_vanity_slug": "cisco",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Cisco",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "74381078-44ac-4581-8471-36bd1ce495b7",
+                "name": "Cisco",
+                "url": "https://www.credly.com/api/v1/organizations/74381078-44ac-4581-8471-36bd1ce495b7",
+                "vanity_url": "https://www.credly.com/org/cisco",
+                "internationalize_badge_templates": false,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/learningatcisco",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "26ef6556-4374-488c-b78c-e012053d9ba9",
+            "name": "Data Analytics Essentials",
+            "image": {
+              "id": "1fdfeaeb-e61c-4450-bdfe-a07bd4e715df",
+              "url": "https://images.credly.com/images/1fdfeaeb-e61c-4450-bdfe-a07bd4e715df/image.png"
+            },
+            "image_url": "https://images.credly.com/images/1fdfeaeb-e61c-4450-bdfe-a07bd4e715df/image.png",
+            "updated_at": "2025-07-08T23:26:14.456Z",
+            "url": "https://www.credly.com/org/cisco/badge/data-analytics-essentials"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "a1ccbf92-1549-42dc-809a-e7a77934ba8a",
+            "activity_type": "Assessment",
+            "required_badge_template_id": null,
+            "title": "Passing score (70%) on Cisco Networking Academy comprehensive exam.",
+            "url": null
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "6bbc97cf-fe77-4463-80ab-6df4914a939a",
+            "name": "Data Analysis",
+            "vanity_slug": "data-analysis",
+            "canonical": true
+          },
+          {
+            "id": "2d544df5-1436-40e2-9e62-80a4d1a5db4d",
+            "name": "Data Collection",
+            "vanity_slug": "data-collection",
+            "canonical": true
+          },
+          {
+            "id": "385e0532-aa1a-495b-9c38-e4cb55470f33",
+            "name": "Data Validation",
+            "vanity_slug": "data-validation",
+            "canonical": true
+          }
+        ]
+      },
+      "image": {
+        "id": "b38a42e0-dc58-4ce2-b6c0-28d978e8aaad",
+        "url": "https://images.credly.com/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/image.png"
+      },
+      "image_url": "https://images.credly.com/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/image.png",
+      "evidence": []
+    },
+    {
+      "id": "43bd43ca-b9fd-4e87-90d0-2428b6ae1e81",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-01",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-01T06:18:54.458-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-01T06:18:54.000-05:00",
+      "last_updated_at": "2026-08-01T06:18:54.489-05:00",
+      "updated_at": "2026-08-01T06:18:54.489-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "0fbd5fae-b784-4ebc-b212-06f7a15f636a",
+        "description": "Those who earn the AI for App Building badge from Google can apply \"vibe coding\"\u2014a technique where natural language is used to generate fully functioning code. They have mapped out their personal workflows to identify opportunities for AI and analyzed these tasks to determine their suitability for an app. They have built custom web applications to solve workflow challenges and possess an understanding of the common pitfalls of vibe coding.",
+        "global_activity_url": "https://www.coursera.org/learn/google-ai-for-app-building",
+        "earn_this_badge_url": "https://www.coursera.org/learn/google-ai-for-app-building",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": false,
+        "job_board_url": null,
+        "name": "Google AI for App Building",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-for-app-building",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T10:20:39.460-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": null,
+        "language": "en",
+        "image": {
+          "id": "2cf18bea-6b75-401a-bf9d-ac0a23f582fd",
+          "url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob"
+        },
+        "image_url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-for-app-building",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "cba6b39c-f4e2-4b75-a7b6-4b8790ced5dc",
+            "name": "Google AI Professional Certificate",
+            "image": {
+              "id": "782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e",
+              "url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob"
+            },
+            "image_url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+            "updated_at": "2026-09-30T13:59:50.544Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-professional-certificate"
+          },
+          {
+            "id": "1a9cea5b-6744-4b71-acad-96af9377f9a0",
+            "name": "Google AI for Data Analysis",
+            "image": {
+              "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+              "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+            },
+            "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+            "updated_at": "2026-09-30T15:19:13.456Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-data-analysis"
+          },
+          {
+            "id": "76c709c7-e9b3-4ef8-b613-60c9514665b5",
+            "name": "Google AI for Brainstorming and Planning",
+            "image": {
+              "id": "fb6dc8be-1471-4aab-b2ab-da1f76080ecf",
+              "url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob"
+            },
+            "image_url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob",
+            "updated_at": "2026-09-30T15:09:26.425Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-brainstorming-and-planning.1"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "4b6f9d28-030c-435f-8efe-266bc913f24c",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete the AI for App Building course with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/learn/google-ai-for-app-building"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "ebddbca5-e32e-463d-b43c-da502b2bafa4",
+            "name": "App building",
+            "vanity_slug": "app-building",
+            "canonical": false
+          },
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "4ebcdf58-4a19-4fc5-82c6-839d067db03f",
+            "name": "vibe coding",
+            "vanity_slug": "vibe-coding",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "2cf18bea-6b75-401a-bf9d-ac0a23f582fd",
+        "url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob"
+      },
+      "image_url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+      "evidence": []
+    },
+    {
+      "id": "da7ac200-e4db-45b7-a834-fcef15154429",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-01",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-01T03:13:55.179-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-01T03:13:55.000-05:00",
+      "last_updated_at": "2026-08-01T03:13:55.210-05:00",
+      "updated_at": "2026-08-01T03:13:55.210-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "76c709c7-e9b3-4ef8-b613-60c9514665b5",
+        "description": "Those who earn the AI for Brainstorming and Planning badge from Google can transform abstract ideas into actionable project plans using AI. They have demonstrated the ability to use AI as a thought partner to brainstorm business concepts, conduct cost-benefit analyses, and identify project risks and dependencies. They are skilled in creating centralized project hubs to keep stakeholders informed and using scheduled actions to automate routine project management tasks.",
+        "global_activity_url": "https://www.coursera.org/learn/google-ai-for-brainstorming-and-planning",
+        "earn_this_badge_url": "https://www.coursera.org/learn/google-ai-for-brainstorming-and-planning",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": false,
+        "job_board_url": null,
+        "name": "Google AI for Brainstorming and Planning",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-for-brainstorming-and-planning.1",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T10:09:26.425-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": null,
+        "language": "en",
+        "image": {
+          "id": "fb6dc8be-1471-4aab-b2ab-da1f76080ecf",
+          "url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob"
+        },
+        "image_url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-for-brainstorming-and-planning.1",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "cba6b39c-f4e2-4b75-a7b6-4b8790ced5dc",
+            "name": "Google AI Professional Certificate",
+            "image": {
+              "id": "782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e",
+              "url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob"
+            },
+            "image_url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+            "updated_at": "2026-09-30T13:59:50.544Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-professional-certificate"
+          },
+          {
+            "id": "1a9cea5b-6744-4b71-acad-96af9377f9a0",
+            "name": "Google AI for Data Analysis",
+            "image": {
+              "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+              "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+            },
+            "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+            "updated_at": "2026-09-30T15:19:13.456Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-data-analysis"
+          },
+          {
+            "id": "0fbd5fae-b784-4ebc-b212-06f7a15f636a",
+            "name": "Google AI for App Building",
+            "image": {
+              "id": "2cf18bea-6b75-401a-bf9d-ac0a23f582fd",
+              "url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob"
+            },
+            "image_url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+            "updated_at": "2026-09-30T15:20:39.460Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-app-building"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "f907d298-9f7b-404e-a5b8-536bcb336bcd",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete the AI for Brainstorming and Planning course with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/learn/google-ai-for-brainstorming-and-planning"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "47554ed2-b4d1-4976-9580-53b0654722e5",
+            "name": "Brainstorming",
+            "vanity_slug": "brainstorming",
+            "canonical": true
+          },
+          {
+            "id": "8ea2d8d6-6005-4241-bc19-f0a8e09b461e",
+            "name": "Coordinating",
+            "vanity_slug": "coordinating",
+            "canonical": false
+          },
+          {
+            "id": "68a606af-0acc-4a4b-a424-d0af6f84bc7b",
+            "name": "Planning",
+            "vanity_slug": "planning",
+            "canonical": true
+          },
+          {
+            "id": "1dd01a52-63fa-4e16-9a8b-3e1cc25e85f0",
+            "name": "Problem Solving",
+            "vanity_slug": "problem-solving",
+            "canonical": true
+          },
+          {
+            "id": "bf216210-44e2-409b-bc99-09fd7699ac9c",
+            "name": "Process Improvement",
+            "vanity_slug": "process-improvement",
+            "canonical": true
+          },
+          {
+            "id": "f030baa0-1b14-4157-ab9c-4d7ebd8b209d",
+            "name": "Project Management",
+            "vanity_slug": "project-management",
+            "canonical": true
+          },
+          {
+            "id": "41ef0c1a-851b-42ff-b6db-d61ed14d4617",
+            "name": "Time Management",
+            "vanity_slug": "time-management",
+            "canonical": true
+          }
+        ]
+      },
+      "image": {
+        "id": "fb6dc8be-1471-4aab-b2ab-da1f76080ecf",
+        "url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob"
+      },
+      "image_url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob",
+      "evidence": []
+    },
+    {
+      "id": "9af30622-26b1-4228-96f6-d5e110eef5e4",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-01",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-01T04:40:17.827-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-01T04:40:17.000-05:00",
+      "last_updated_at": "2026-08-01T04:40:17.862-05:00",
+      "updated_at": "2026-08-01T04:40:17.862-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "d777f8f5-a197-4359-98f2-3a9feef73e1f",
+        "description": "Those who earn the AI for Content Creation badge from Google can use AI to generate and transform multimedia content. They have demonstrated the ability to create marketing assets, including images and video, and enhance presentation slides for maximum engagement with image and video generation models. They possess the skills to critique creative work against brand guidelines and refine outputs to ensure they are polished and align to standards.",
+        "global_activity_url": "https://www.coursera.org/learn/google-ai-for-content-creation",
+        "earn_this_badge_url": "https://www.coursera.org/learn/google-ai-for-content-creation",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": false,
+        "job_board_url": null,
+        "name": "Google AI for Content Creation",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-for-content-creation",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T10:17:58.465-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": null,
+        "language": "en",
+        "image": {
+          "id": "f0c5c16d-1480-4968-9259-50851d03f79a",
+          "url": "https://images.credly.com/images/f0c5c16d-1480-4968-9259-50851d03f79a/blob"
+        },
+        "image_url": "https://images.credly.com/images/f0c5c16d-1480-4968-9259-50851d03f79a/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-for-content-creation",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "0fbd5fae-b784-4ebc-b212-06f7a15f636a",
+            "name": "Google AI for App Building",
+            "image": {
+              "id": "2cf18bea-6b75-401a-bf9d-ac0a23f582fd",
+              "url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob"
+            },
+            "image_url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+            "updated_at": "2026-09-30T15:20:39.460Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-app-building"
+          },
+          {
+            "id": "1a9cea5b-6744-4b71-acad-96af9377f9a0",
+            "name": "Google AI for Data Analysis",
+            "image": {
+              "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+              "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+            },
+            "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+            "updated_at": "2026-09-30T15:19:13.456Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-data-analysis"
+          },
+          {
+            "id": "cba6b39c-f4e2-4b75-a7b6-4b8790ced5dc",
+            "name": "Google AI Professional Certificate",
+            "image": {
+              "id": "782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e",
+              "url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob"
+            },
+            "image_url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+            "updated_at": "2026-09-30T13:59:50.544Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-professional-certificate"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "58f089fe-a5ed-4f15-9120-9eb3efacbef0",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete the AI for Content Creation course with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/learn/google-ai-for-content-creation"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "1727c0ad-9d16-4520-8e75-052f0c6c8805",
+            "name": "Brand consistency",
+            "vanity_slug": "brand-consistency",
+            "canonical": false
+          },
+          {
+            "id": "be99a516-7f35-40ed-8ccd-29e25802c0f7",
+            "name": "Content Strategy",
+            "vanity_slug": "content-strategy",
+            "canonical": true
+          },
+          {
+            "id": "9cbefeea-9054-4f72-9a50-1d3be59c39b6",
+            "name": "Image Generation",
+            "vanity_slug": "image-generation",
+            "canonical": true
+          },
+          {
+            "id": "4066e99b-c37c-45bd-b62b-49b6753c9dc3",
+            "name": "Presentation Design",
+            "vanity_slug": "presentation-design",
+            "canonical": false
+          },
+          {
+            "id": "60608cca-09b5-4892-84b6-f6d0ae783fdb",
+            "name": "Prototyping",
+            "vanity_slug": "prototyping",
+            "canonical": true
+          },
+          {
+            "id": "50664980-4b3c-419f-97a2-e098ccec40f6",
+            "name": "Video Generation",
+            "vanity_slug": "video-generation",
+            "canonical": false
+          },
+          {
+            "id": "4b54ee55-a4dc-4c40-bf2a-d8c23d756cb5",
+            "name": "Visual Storytelling",
+            "vanity_slug": "visual-storytelling",
+            "canonical": true
+          }
+        ]
+      },
+      "image": {
+        "id": "f0c5c16d-1480-4968-9259-50851d03f79a",
+        "url": "https://images.credly.com/images/f0c5c16d-1480-4968-9259-50851d03f79a/blob"
+      },
+      "image_url": "https://images.credly.com/images/f0c5c16d-1480-4968-9259-50851d03f79a/blob",
+      "evidence": []
+    },
+    {
+      "id": "122f85ad-0c2a-44e8-9661-62f4627c0979",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-01",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-01T05:13:34.860-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-01T05:13:34.000-05:00",
+      "last_updated_at": "2026-08-01T05:13:34.889-05:00",
+      "updated_at": "2026-08-01T05:13:34.889-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "1a9cea5b-6744-4b71-acad-96af9377f9a0",
+        "description": "Those who earn the AI for Data Analysis badge from Google can use AI to clean, analyze, and visualize complex data. They have acquired the skills to convert messy, unstructured data into structured formats and develop spreadsheet functions using natural language. Beyond basic analysis, they can collaborate with AI to identify key business metrics, and visualize their findings to drive evidence-based decision making.",
+        "global_activity_url": "https://www.coursera.org/learn/google-ai-for-data-analysis",
+        "earn_this_badge_url": "https://www.coursera.org/learn/google-ai-for-data-analysis",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": false,
+        "job_board_url": null,
+        "name": "Google AI for Data Analysis",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-for-data-analysis",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T10:19:13.456-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": null,
+        "language": "en",
+        "image": {
+          "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+          "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+        },
+        "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-for-data-analysis",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "cba6b39c-f4e2-4b75-a7b6-4b8790ced5dc",
+            "name": "Google AI Professional Certificate",
+            "image": {
+              "id": "782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e",
+              "url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob"
+            },
+            "image_url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+            "updated_at": "2026-09-30T13:59:50.544Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-professional-certificate"
+          },
+          {
+            "id": "0fbd5fae-b784-4ebc-b212-06f7a15f636a",
+            "name": "Google AI for App Building",
+            "image": {
+              "id": "2cf18bea-6b75-401a-bf9d-ac0a23f582fd",
+              "url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob"
+            },
+            "image_url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+            "updated_at": "2026-09-30T15:20:39.460Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-app-building"
+          },
+          {
+            "id": "85929cf1-d37d-4f6e-9ebe-4d834b832a87",
+            "name": "Google AI for Writing and Communicating",
+            "image": {
+              "id": "791a77e5-1590-40bc-92a9-c69126fa4e4b",
+              "url": "https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob"
+            },
+            "image_url": "https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob",
+            "updated_at": "2026-09-30T15:14:13.780Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-writing-and-communicating"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "fbcf919b-a8a9-444c-b7ab-0b4fc838a0cd",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete the AI for Data Analysis course with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/learn/google-ai-for-data-analysis"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "6bbc97cf-fe77-4463-80ab-6df4914a939a",
+            "name": "Data Analysis",
+            "vanity_slug": "data-analysis",
+            "canonical": true
+          },
+          {
+            "id": "3bea7002-83ed-499a-8ce7-1d8fa47998d2",
+            "name": "Data Manipulation",
+            "vanity_slug": "data-manipulation",
+            "canonical": true
+          },
+          {
+            "id": "b98acd71-823e-43e5-bf12-e4423b2d72f3",
+            "name": "Data Reporting",
+            "vanity_slug": "data-reporting",
+            "canonical": false
+          },
+          {
+            "id": "f7d62d7d-1b77-4c1e-8df0-14756de6d6a8",
+            "name": "Data Visualization",
+            "vanity_slug": "data-visualization",
+            "canonical": true
+          },
+          {
+            "id": "66a382e3-1bb3-4b28-91fb-7e0c62c9b74c",
+            "name": "Data-Driven Decision Making",
+            "vanity_slug": "data-driven-decision-making.ae8649f9",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+        "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+      },
+      "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+      "evidence": []
+    },
+    {
+      "id": "16a164a2-5986-4224-b9a2-cf8c8cee3fdb",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-01",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-01T03:31:19.927-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-01T03:31:19.000-05:00",
+      "last_updated_at": "2026-08-01T03:31:19.965-05:00",
+      "updated_at": "2026-08-01T03:31:19.965-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "ef919268-fd5b-4774-a752-92cca3eb6f6d",
+        "description": "Those who earn the AI for Research and Insights badge from Google can leverage AI to increase the speed and depth of their research. They have the skills to synthesize complex, multimodal information (text, video, documents) into concise summaries and reports. Furthermore, they have demonstrated the ability to validate sources, create expert personas using Gems to pressure-test ideas, and use tools like Gemini Deep Research to generate data-backed insights to help inform decisions.",
+        "global_activity_url": "https://www.coursera.org/learn/google-ai-for-research-and-insights",
+        "earn_this_badge_url": "https://www.coursera.org/learn/google-ai-for-research-and-insights",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": false,
+        "job_board_url": null,
+        "name": "Google AI for Research and Insights",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-for-research-and-insights",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T10:12:13.029-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": null,
+        "language": "en",
+        "image": {
+          "id": "c065d009-d51b-40f8-8f9b-4b90cb4ece67",
+          "url": "https://images.credly.com/images/c065d009-d51b-40f8-8f9b-4b90cb4ece67/blob"
+        },
+        "image_url": "https://images.credly.com/images/c065d009-d51b-40f8-8f9b-4b90cb4ece67/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-for-research-and-insights",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "0fbd5fae-b784-4ebc-b212-06f7a15f636a",
+            "name": "Google AI for App Building",
+            "image": {
+              "id": "2cf18bea-6b75-401a-bf9d-ac0a23f582fd",
+              "url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob"
+            },
+            "image_url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+            "updated_at": "2026-09-30T15:20:39.460Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-app-building"
+          },
+          {
+            "id": "1a9cea5b-6744-4b71-acad-96af9377f9a0",
+            "name": "Google AI for Data Analysis",
+            "image": {
+              "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+              "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+            },
+            "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+            "updated_at": "2026-09-30T15:19:13.456Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-data-analysis"
+          },
+          {
+            "id": "cba6b39c-f4e2-4b75-a7b6-4b8790ced5dc",
+            "name": "Google AI Professional Certificate",
+            "image": {
+              "id": "782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e",
+              "url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob"
+            },
+            "image_url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+            "updated_at": "2026-09-30T13:59:50.544Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-professional-certificate"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "9c173771-18b6-4d88-bfb2-057912ae5b93",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete the AI for Research and Insights course with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/learn/google-ai-for-research-and-insights"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "1431c801-cd24-472b-90ef-cb078db6d1ec",
+            "name": "Information Synthesis",
+            "vanity_slug": "information-synthesis",
+            "canonical": true
+          },
+          {
+            "id": "181cf3a4-b33d-4e8b-b8d0-1f9bd10ad194",
+            "name": "Reports",
+            "vanity_slug": "reports",
+            "canonical": false
+          },
+          {
+            "id": "218eddee-753b-41a2-b279-548d2b64189a",
+            "name": "Research",
+            "vanity_slug": "research",
+            "canonical": true
+          },
+          {
+            "id": "2f7ed34b-1082-4ec9-9666-e502749aa172",
+            "name": "Synthesis",
+            "vanity_slug": "synthesis",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "c065d009-d51b-40f8-8f9b-4b90cb4ece67",
+        "url": "https://images.credly.com/images/c065d009-d51b-40f8-8f9b-4b90cb4ece67/blob"
+      },
+      "image_url": "https://images.credly.com/images/c065d009-d51b-40f8-8f9b-4b90cb4ece67/blob",
+      "evidence": []
+    },
+    {
+      "id": "74d7bc77-450d-4c8e-8e5b-78c36b64845a",
+      "expires_at_date": null,
+      "issued_at_date": "2026-08-01",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-08-01T04:05:46.826-05:00",
+      "expires_at": null,
+      "issued_at": "2026-08-01T04:05:46.000-05:00",
+      "last_updated_at": "2026-08-01T04:05:46.856-05:00",
+      "updated_at": "2026-08-01T04:05:46.856-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "85929cf1-d37d-4f6e-9ebe-4d834b832a87",
+        "description": "Those who earn the AI for Writing and Communicating badge from Google can use AI to refine communication strategies and produce high-quality writing. They are proficient in transforming meeting transcripts into actionable decision lists and adapting messages for diverse audiences using Gemini Canvas. They have also practiced using AI to practice their talking points ahead of a high stakes conversation and anticipate stakeholder feedback to improve work outcomes.",
+        "global_activity_url": "https://www.coursera.org/learn/google-ai-for-writing-and-communicating",
+        "earn_this_badge_url": "https://www.coursera.org/learn/google-ai-for-writing-and-communicating",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": false,
+        "job_board_url": null,
+        "name": "Google AI for Writing and Communicating",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-for-writing-and-communicating",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T10:14:13.780-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": null,
+        "language": "en",
+        "image": {
+          "id": "791a77e5-1590-40bc-92a9-c69126fa4e4b",
+          "url": "https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob"
+        },
+        "image_url": "https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-for-writing-and-communicating",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "1a9cea5b-6744-4b71-acad-96af9377f9a0",
+            "name": "Google AI for Data Analysis",
+            "image": {
+              "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+              "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+            },
+            "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+            "updated_at": "2026-09-30T15:19:13.456Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-data-analysis"
+          },
+          {
+            "id": "cba6b39c-f4e2-4b75-a7b6-4b8790ced5dc",
+            "name": "Google AI Professional Certificate",
+            "image": {
+              "id": "782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e",
+              "url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob"
+            },
+            "image_url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+            "updated_at": "2026-09-30T13:59:50.544Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-professional-certificate"
+          },
+          {
+            "id": "0fbd5fae-b784-4ebc-b212-06f7a15f636a",
+            "name": "Google AI for App Building",
+            "image": {
+              "id": "2cf18bea-6b75-401a-bf9d-ac0a23f582fd",
+              "url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob"
+            },
+            "image_url": "https://images.credly.com/images/2cf18bea-6b75-401a-bf9d-ac0a23f582fd/blob",
+            "updated_at": "2026-09-30T15:20:39.460Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-app-building"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "3188e35d-4d49-4670-a9c0-c6568cbc63d1",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete the AI for Writing and Communicating course with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/learn/google-ai-for-writing-and-communicating"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "6c664cb3-80e9-4c2d-9060-3a73f3ae22d2",
+            "name": "Collaboration",
+            "vanity_slug": "collaboration",
+            "canonical": true
+          },
+          {
+            "id": "0cd5a594-819d-42d2-a457-3ac800b54dec",
+            "name": "Communication",
+            "vanity_slug": "communication",
+            "canonical": false
+          },
+          {
+            "id": "8785f185-7443-4522-8f95-f676b108c9ec",
+            "name": "Editing",
+            "vanity_slug": "editing",
+            "canonical": true
+          },
+          {
+            "id": "141fcb2a-5f76-4c8d-8042-0574bd7e2ba5",
+            "name": "Stakeholder Engagement",
+            "vanity_slug": "stakeholder-engagement",
+            "canonical": true
+          },
+          {
+            "id": "50faa133-476d-44ae-930e-23617c938059",
+            "name": "Transcribing",
+            "vanity_slug": "transcribing",
+            "canonical": false
+          },
+          {
+            "id": "b0da3871-7d41-4535-a68b-78be5a3062cc",
+            "name": "Writing",
+            "vanity_slug": "writing",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "791a77e5-1590-40bc-92a9-c69126fa4e4b",
+        "url": "https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob"
+      },
+      "image_url": "https://images.credly.com/images/791a77e5-1590-40bc-92a9-c69126fa4e4b/blob",
+      "evidence": []
+    },
+    {
+      "id": "38c57e20-4c47-4ac6-891b-926b0501cb7d",
+      "expires_at_date": null,
+      "issued_at_date": "2026-07-31",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-07-31T11:11:27.305-05:00",
+      "expires_at": null,
+      "issued_at": "2026-07-31T11:11:26.000-05:00",
+      "last_updated_at": "2026-07-31T11:11:27.354-05:00",
+      "updated_at": "2026-07-31T11:11:27.354-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "a53972be-4a5f-49ca-8c24-a728ee702348",
+        "description": "Those who earn the Google AI Essentials Certificate, developed by Google, have demonstrated their competence in integrating AI into their work. Through hands-on activities and assessments, graduates develop a foundational understanding of AI principles and practical proficiency in applying generative AI tools to workplace tasks, including writing effective prompts and using AI responsibly.",
+        "global_activity_url": "https://www.coursera.org",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Google AI Essentials V1",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-essentials-v1",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2025-10-14T13:13:26.334-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": "Learning",
+        "language": "en",
+        "image": {
+          "id": "ea3eec65-ddad-4242-9c59-1defac0fa2d9",
+          "url": "https://images.credly.com/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png"
+        },
+        "image_url": "https://images.credly.com/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-essentials-v1",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "4ebf39a4-3d0b-44dc-b91c-1ea07d79cda8",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete Google AI Essentials available on Coursera.org with a passing score of 80% or higher",
+            "url": "https://www.coursera.org/google-learn/ai-essentials"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "cd7336a2-45ee-47f2-8f21-23b9c27b4adc",
+            "name": "Augment tasks with AI",
+            "vanity_slug": "augment-tasks-with-ai",
+            "canonical": false
+          },
+          {
+            "id": "80b56616-5c4f-40dd-be20-50562a562f83",
+            "name": "Critical Thinking",
+            "vanity_slug": "critical-thinking",
+            "canonical": true
+          },
+          {
+            "id": "44541893-fc12-4a1d-9d35-e4d071ed0abc",
+            "name": "Evaluate AI tools",
+            "vanity_slug": "evaluate-ai-tools",
+            "canonical": false
+          },
+          {
+            "id": "95f30a0c-d8f2-4e72-b51f-13244c63d5b5",
+            "name": "Iterative thinking",
+            "vanity_slug": "iterative-thinking",
+            "canonical": false
+          },
+          {
+            "id": "1dd01a52-63fa-4e16-9a8b-3e1cc25e85f0",
+            "name": "Problem Solving",
+            "vanity_slug": "problem-solving",
+            "canonical": true
+          },
+          {
+            "id": "4905d9a2-f6d6-4e17-9472-18bdd7174f02",
+            "name": "Prompt Engineering",
+            "vanity_slug": "prompt-engineering",
+            "canonical": true
+          },
+          {
+            "id": "f5dba94b-fb7d-4f91-8a6d-d1444bf8d42b",
+            "name": "Recognize AI harms",
+            "vanity_slug": "recognize-ai-harms",
+            "canonical": false
+          },
+          {
+            "id": "f5bfe129-7ebb-4a40-a2c8-d1877bc6c11e",
+            "name": "Use AI responsibly",
+            "vanity_slug": "use-ai-responsibly",
+            "canonical": false
+          },
+          {
+            "id": "fd4f72c7-10c9-4695-bcbe-7e8a0af379be",
+            "name": "Use generative AI technology",
+            "vanity_slug": "use-generative-ai-technology",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "ea3eec65-ddad-4242-9c59-1defac0fa2d9",
+        "url": "https://images.credly.com/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png"
+      },
+      "image_url": "https://images.credly.com/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png",
+      "evidence": []
+    },
+    {
+      "id": "d5a5fe3d-7543-4b6c-ab6b-47d37607c024",
+      "expires_at_date": null,
+      "issued_at_date": "2026-07-15",
+      "issued_to": "ABDUL SAMI UTHWAL",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-07-16T15:13:13.088-05:00",
+      "expires_at": null,
+      "issued_at": "2026-07-15T13:53:58.000-05:00",
+      "last_updated_at": "2026-07-16T15:13:13.088-05:00",
+      "updated_at": "2026-07-16T15:13:13.090-05:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "38867660-aa99-4ae8-b379-b61dc6ce2d2d",
+        "description": "Those who earn the AI Fundamentals badge from Google have adopted the \"AI as a Collaborator\" mindset and developed an understanding of the AI ecosystem, including models, features, and applications. They are familiar with AI strengths, limitations and risks. They have mastered prompting and have practiced advanced techniques. They have demonstrated the ability to use AI responsibly by applying the ACT framework (Ask, Check, Tell) to evaluate outputs for accuracy, bias, and privacy risks.",
+        "global_activity_url": "https://www.coursera.org/learn/google-ai-fundamentals",
+        "earn_this_badge_url": "https://www.coursera.org/learn/google-ai-fundamentals",
+        "enable_earn_this_badge": true,
+        "enable_detail_attribute_visibility": false,
+        "job_board_url": null,
+        "name": "Google AI Fundamentals",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-ai-fundamentals",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T10:08:28.425-05:00",
+        "level": null,
+        "time_to_earn": null,
+        "cost": null,
+        "type_category": null,
+        "language": "en",
+        "image": {
+          "id": "36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64",
+          "url": "https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob"
+        },
+        "image_url": "https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-ai-fundamentals",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": true,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "76c709c7-e9b3-4ef8-b613-60c9514665b5",
+            "name": "Google AI for Brainstorming and Planning",
+            "image": {
+              "id": "fb6dc8be-1471-4aab-b2ab-da1f76080ecf",
+              "url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob"
+            },
+            "image_url": "https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/blob",
+            "updated_at": "2026-09-30T15:09:26.425Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-brainstorming-and-planning.1"
+          },
+          {
+            "id": "cba6b39c-f4e2-4b75-a7b6-4b8790ced5dc",
+            "name": "Google AI Professional Certificate",
+            "image": {
+              "id": "782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e",
+              "url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob"
+            },
+            "image_url": "https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob",
+            "updated_at": "2026-09-30T13:59:50.544Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-professional-certificate"
+          },
+          {
+            "id": "1a9cea5b-6744-4b71-acad-96af9377f9a0",
+            "name": "Google AI for Data Analysis",
+            "image": {
+              "id": "97e068dc-d64a-4806-a6cd-5c4e68fa3d5f",
+              "url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob"
+            },
+            "image_url": "https://images.credly.com/images/97e068dc-d64a-4806-a6cd-5c4e68fa3d5f/blob",
+            "updated_at": "2026-09-30T15:19:13.456Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-ai-for-data-analysis"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "fc8affdd-c2b3-403c-973b-33ed8c250932",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successfully complete the AI Fundamentals course with a passing score of 80% or higher.",
+            "url": "https://www.coursera.org/learn/google-ai-fundamentals"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "40f6a7fe-adef-44d5-b7aa-37ce1e78a398",
+            "name": "AI Acumen",
+            "vanity_slug": "ai-acumen",
+            "canonical": false
+          },
+          {
+            "id": "3548013a-e914-4b23-b4fc-3fd5a416fa30",
+            "name": "Artificial Intelligence (AI)",
+            "vanity_slug": "artificial-intelligence-ai",
+            "canonical": true
+          },
+          {
+            "id": "5b4e077b-347d-4944-a064-0bbee7e7490f",
+            "name": "Multimodal Prompting",
+            "vanity_slug": "multimodal-prompting",
+            "canonical": false
+          },
+          {
+            "id": "4905d9a2-f6d6-4e17-9472-18bdd7174f02",
+            "name": "Prompt Engineering",
+            "vanity_slug": "prompt-engineering",
+            "canonical": true
+          },
+          {
+            "id": "14f931c4-4e0c-4e62-b1bd-642f8c7d61fe",
+            "name": "Prompt chaining",
+            "vanity_slug": "prompt-chaining",
+            "canonical": false
+          },
+          {
+            "id": "0742f381-453f-4b9e-9ccd-a82a5b8999fd",
+            "name": "Responsible AI",
+            "vanity_slug": "responsible-ai",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64",
+        "url": "https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob"
+      },
+      "image_url": "https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob",
+      "evidence": []
+    }
+  ],
+  "metadata": {
+    "count": 15,
+    "current_page": 1,
+    "total_count": 15,
+    "total_pages": 1,
+    "per": 48,
+    "previous_page_url": null,
+    "next_page_url": null
+  }
+}
