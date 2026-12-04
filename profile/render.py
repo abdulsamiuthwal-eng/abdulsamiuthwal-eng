@@ -438,8 +438,9 @@ def header(st):
         f'<circle cx="{sx:.0f}" cy="{sy:.0f}" r="12" stroke="{TANG}" stroke-width="3"/><circle cx="{sx:.0f}" cy="{sy:.0f}" r="4" fill="{TANG}" class="breathe"/></g>'
     )
     x0 = 606
+    hdr_name = NAME.upper()
     name_size = 62
-    while tw("b8", NAME, name_size, -2.0) > (W - x0 - 40) and name_size > 46:
+    while tw("b8", hdr_name, name_size, -2.0) > (W - x0 - 40) and name_size > 38:
         name_size -= 2
     roles = [
         "SOFTWARE ENGINEER",
@@ -496,11 +497,11 @@ def header(st):
         )
     right = (
         f'<text x="{x0}" y="132" class="m rise" font-size="15" fill="{MUTE}">~/github <tspan fill="{SAGE}">$</tspan> whoami</text>'
-        f'<text x="{x0 - 3}" y="208" class="b rise" font-weight="800" font-size="{name_size}" letter-spacing="-2" fill="{TEXT}" style="animation-delay:.15s">{esc(NAME)}</text>'
+        f'<text x="{x0 - 3}" y="208" class="b rise" font-weight="800" font-size="{name_size}" letter-spacing="-2" fill="{TEXT}" style="animation-delay:.15s">{esc(hdr_name)}</text>'
         + typing
     )
     chips = [
-        ("pin", "Faisalabad / Lahore, Punjab, Pakistan"),
+        ("pin", "Lahore, Punjab, Pakistan"),
         ("cap", "The University of Faisalabad · BSSE"),
         ("bolt", "Focus: PyTorch · LangGraph · YOLOv8 · FastAPI"),
     ]
