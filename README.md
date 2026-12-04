@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/07-activity.svg?v=3" width="100%" alt="Contribution activity, Apr 2026 onward (weekly)" />
+  <img src="./profile/cards/07-activity-apr.svg" width="100%" alt="Contribution activity, Apr 2026 onward (weekly)" />
 </p>
 
 <p align="center">

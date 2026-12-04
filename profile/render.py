@@ -967,7 +967,7 @@ def activity(st):
         f'<text x="{bx:.0f}" y="{py_ - 43:.0f}" text-anchor="middle" class="m" font-size="12" fill="{BG}">peak · {vals[pk]}</text></g>'
     )
     css = ".up3{transform-box:fill-box;transform-origin:bottom;animation:up3 1.6s .2s cubic-bezier(.34,1.3,.64,1) both}@keyframes up3{from{transform:scaleY(0)}}"
-    doc("07-activity.svg", W, H, body, css, fonts=("b7", "mo"))
+    doc("07-activity-apr.svg", W, H, body, css, fonts=("b7", "mo"))
 
 
 # ─────────── 08 · 3D TROPHIES on pedestals ───────────
