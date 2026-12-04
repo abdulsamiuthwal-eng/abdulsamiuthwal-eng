@@ -42,6 +42,9 @@
 </p>
 
 <!--GH_ACH_START-->
+<p align="center">
+  <img src="./profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements" />
+</p>
 <!--GH_ACH_END-->
 
 <p align="center">
