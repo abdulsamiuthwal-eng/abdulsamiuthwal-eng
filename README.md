@@ -157,9 +157,10 @@
 <!--CREDLY_TABLE_END-->
 
 #### Additional Verified Highlights
+- **HackerRank:** [*Software Engineer Role Certification* (`B87A3FD1DC00`)](https://www.hackerrank.com/certificates/b87a3fd1dc00) & [*Python (Basic)* (`D039C591BBD4`)](https://www.hackerrank.com/certificates/d039c591bbd4) — also archived at [my-credentials.vercel.app/#hackerrank ↗](https://my-credentials.vercel.app/#hackerrank) *(Dec 5, 2026)*.
 - **Anthropic Academy (20 Verified Courses):** Including [*Claude Code 101* (`wncwz8rd23ro`)](https://verify.skilljar.com/c/wncwz8rd23ro), MCP, Agent Skills, Subagents, RAG with Claude, Amazon Bedrock & Google Vertex AI.
 - **freeCodeCamp:** [*Scientific Computing with Python*](https://www.freecodecamp.org/certification/samiuthwal/scientific-computing-with-python-v9)
-- **OpenAI / DeepLearning.AI, Google Career Certificates (32 courses), AWS, HP LIFE, Microsoft & LinkedIn Learning, Deloitte & Walmart Forage.**
+- **OpenAI Academy, Google Career Certificates (32 courses), AWS, HP LIFE, Microsoft & LinkedIn Learning, Deloitte & Walmart Forage.**
 
 </details>
 
