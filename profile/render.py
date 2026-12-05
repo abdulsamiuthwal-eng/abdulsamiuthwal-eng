@@ -988,12 +988,12 @@ def trophies(st, credly_badges):
         ("Stars", st["stars"], [200, 100, 50, 20, 10, 1], None),
         ("Repos", st["repos"], [80, 50, 20, 15, 10, 1], None),
         ("Pull Reqs", st["prs"], [100, 50, 25, 10, 5, 1], None),
-        ("Followers", st["followers"], [200, 100, 50, 20, 5, 1], None),
+        ("MS Learn", 28, [40, 25, 18, 12, 6, 1], "28 badges"),
         ("Credly", nb, [25, 18, 12, 8, 4, 1], f"{nb} badges"),
     ]
     ranks = ["SSS", "SS", "S", "AAA", "AA", "A"]
     metal = {"S": ("#FFE58A", "#D9A520", "#8A5A00"), "A": ("#FFFFFF", "#C9C4BC", "#6E6962"), "B": ("#FFC9A3", "#C9774A", "#6E3A1C")}
-    body = card(W, H, "Trophy Cabinet", "AUTO-RANKED DAILY · GITHUB & CREDLY · 3D")
+    body = card(W, H, "Trophy Cabinet", "AUTO-RANKED DAILY · GITHUB, MS LEARN & CREDLY · 3D")
     w = (W - 64) / len(T)
     defs = "<defs>"
     for k, (name, v, th, custom_sub) in enumerate(T):
@@ -1024,7 +1024,7 @@ def trophies(st, credly_badges):
             f'<rect x="{cx - 40:.0f}" y="306" width="{max(4, 80 * min(1, v / th[0])):.0f}" height="4" rx="2" fill="{mid}" class="grow" style="animation-delay:{.6 + k * .08:.2f}s"/>'
         )
         body += f'<g class="rise" style="animation-delay:{.15 + k * .08:.2f}s">{cup}</g>'
-    hdr = card(W, H, "Trophy Cabinet", "AUTO-RANKED DAILY · GITHUB & CREDLY · 3D")
+    hdr = card(W, H, "Trophy Cabinet", "AUTO-RANKED DAILY · GITHUB, MS LEARN & CREDLY · 3D")
     body = body.replace(hdr, hdr + defs + "</defs>", 1)
     css = ".float{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}"
     doc("08-trophies.svg", W, H, body, css, fonts=("b7", "b8", "mo"))
