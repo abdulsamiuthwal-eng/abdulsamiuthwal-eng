@@ -294,18 +294,19 @@ def load_credly():
     return badges, live
 
 
-ACH_NAMES = {
-    "pull-shark": "Pull Shark",
-    "yolo": "YOLO",
-    "quickdraw": "Quickdraw",
-    "pair-extraordinaire": "Pair Extraordinaire",
-    "starstruck": "Starstruck",
-    "galaxy-brain": "Galaxy Brain",
-    "arctic-code-vault-contributor": "Arctic Code Vault",
-    "public-sponsor": "Public Sponsor",
-    "heart-on-your-sleeve": "Heart On Your Sleeve",
-    "open-sourcerer": "Open Sourcerer",
+ACH_META = {
+    "pull-shark": ("Pull Shark", TANG, "MERGED PULL REQUESTS", "PR SHIPPER"),
+    "yolo": ("YOLO", BUTTER, "MERGED WITHOUT REVIEW", "FEARLESS MERGE"),
+    "quickdraw": ("Quickdraw", SAGE, "CLOSED ISSUE < 5 MIN", "FAST RESPONDER"),
+    "pair-extraordinaire": ("Pair Extraordinaire", BLUSH, "CO-AUTHORED PR MERGED", "TEAM COLLAB"),
+    "starstruck": ("Starstruck", BUTTER, "STARRED REPO MILESTONE", "CROWD FAVORITE"),
+    "galaxy-brain": ("Galaxy Brain", "#A78BFA", "ACCEPTED DISCUSSIONS", "DEEP SOLVER"),
+    "arctic-code-vault-contributor": ("Arctic Code Vault", "#7DD3FC", "2020 ARCHIVE SNAPSHOT", "LEGACY CODE"),
+    "public-sponsor": ("Public Sponsor", BLUSH, "OPEN SOURCE BACKER", "OSS PATRON"),
+    "heart-on-your-sleeve": ("Heart On Your Sleeve", BLUSH, "COMMUNITY REACTIONS", "ENGAGED"),
+    "open-sourcerer": ("Open Sourcerer", SAGE, "PUBLIC REPO PR MERGED", "OPEN SOURCE"),
 }
+ACH_NAMES = {k: v[0] for k, v in ACH_META.items()}
 
 
 def load_achievements():
@@ -320,8 +321,11 @@ def load_achievements():
             slug = m.group(1)
             if slug in [f[0] for f in found]:
                 continue
-            tier = re.search(r">\s*x(\d)\s*<", html[m.end(): m.end() + 1500])
-            found.append((slug, int(tier.group(1)) if tier else 1))
+            chunk = html[m.end(): m.end() + 1500]
+            tier = re.search(r">\s*x(\d)\s*<", chunk)
+            img_m = re.search(r'<img[^>]+src="([^"]+)"', chunk)
+            img_url = img_m.group(1) if img_m else ""
+            found.append((slug, int(tier.group(1)) if tier else 1, img_url))
         print(f"  achievements: live ({len(found)})")
         return found
     except urllib.error.HTTPError as e:
@@ -1031,15 +1035,15 @@ def trophies(st, credly_badges):
 
 
 # ─────────── 09 · LIVE CREDLY VERIFIED BADGES (auto-synced) ───────────
-def fetch_badge_thumb_b64(url):
+def fetch_badge_thumb_b64(url, size=64):
+    """Download, resize, and base64-encode a badge image cleanly for standalone SVGs."""
     if not url:
         return None
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         data = urllib.request.urlopen(req, timeout=12).read()
         im = Image.open(io.BytesIO(data)).convert("RGBA")
-        im = ImageOps.contain(im, (64, 64), Image.LANCZOS)
-        # Quantize RGBA smoothly to keep SVG lightweight
+        im = ImageOps.contain(im, (size, size), Image.LANCZOS)
         buf = io.BytesIO()
         im.save(buf, format="PNG", optimize=True)
         return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
@@ -1103,28 +1107,196 @@ def credly_badges_card(badges, live):
     doc("09-credly-badges.svg", W, H, body, "", fonts=("b7", "mo"))
 
 
+def _ach_fallback_glyph(slug, cx, cy, acc):
+    """Crisp distinct vector glyphs used when official badge artwork cannot be fetched."""
+    if slug == "pull-shark":
+        return (
+            f'<circle cx="{cx - 9}" cy="{cy - 10}" r="4.5" stroke="{acc}" stroke-width="2.4"/>'
+            f'<circle cx="{cx - 9}" cy="{cy + 11}" r="4.5" stroke="{acc}" stroke-width="2.4"/>'
+            f'<circle cx="{cx + 10}" cy="{cy + 11}" r="4.5" stroke="{acc}" stroke-width="2.4"/>'
+            f'<path d="M{cx - 9} {cy - 5}V{cy + 6}M{cx + 10} {cy + 6}V{cy - 2}C{cx + 10} {cy - 8} {cx + 4} {cy - 10} {cx - 2} {cy - 10}" '
+            f'stroke="{acc}" stroke-width="2.4" stroke-linecap="round"/>'
+        )
+    if slug == "yolo":
+        return (
+            f'<path d="M{cx + 3} {cy - 20}L{cx - 13} {cy + 2}H{cx + 1}L{cx - 4} {cy + 20}L{cx + 14} {cy - 3}H{cx}Z" '
+            f'fill="{acc}" fill-opacity=".22" stroke="{acc}" stroke-width="2.2" stroke-linejoin="round"/>'
+        )
+    if slug == "quickdraw":
+        return (
+            f'<circle cx="{cx}" cy="{cy}" r="14" stroke="{acc}" stroke-width="2.2"/>'
+            f'<path d="M{cx} {cy - 19}V{cy - 10}M{cx} {cy + 10}V{cy + 19}M{cx - 19} {cy}H{cx - 10}M{cx + 10} {cy}H{cx + 19}" '
+            f'stroke="{acc}" stroke-width="2.2" stroke-linecap="round"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="4" fill="{acc}"/>'
+        )
+    if slug == "starstruck":
+        return star(cx, cy, 18, acc)
+    if slug == "pair-extraordinaire":
+        return (
+            f'<circle cx="{cx - 7}" cy="{cy - 4}" r="7" stroke="{acc}" stroke-width="2.2"/>'
+            f'<circle cx="{cx + 8}" cy="{cy - 4}" r="7" stroke="{acc}" stroke-width="2.2"/>'
+            f'<path d="M{cx - 16} {cy + 14}C{cx - 16} {cy + 7} {cx + 1} {cy + 7} {cx + 1} {cy + 14}'
+            f'M{cx} {cy + 14}C{cx} {cy + 7} {cx + 16} {cy + 7} {cx + 16} {cy + 14}" stroke="{acc}" stroke-width="2.2" stroke-linecap="round"/>'
+        )
+    return icon("github", round(cx - 14), round(cy - 14), 28, acc)
+
+
 def achievements(achs):
+    """Render distinct Bento showcase cards embedding official GitHub Achievement medallions."""
     if not achs:
         return False
-    W, H = 1280, 300
-    body = card(W, H, "GitHub Achievements", f"{len(achs)} UNLOCKED")
+
+    W = 1280
     n = min(len(achs), 8)
-    w = (W - 64) / max(n, 4)
-    off = (W - 64 - w * n) / 2
-    for k, (slug, tier) in enumerate(achs[:8]):
-        cx, cy = 32 + off + w * k + w / 2, 158
-        rc = {2: "#C98A5B", 3: "#D6D2CB", 4: BUTTER}.get(min(tier, 4), LINE)
-        hx = lambda r: "M" + "L".join(f"{cx + r * math.cos(math.radians(a - 90)):.1f} {cy + r * math.sin(math.radians(a - 90)):.1f}" for a in range(0, 360, 60)) + "Z"
-        g_svg = f'<path d="M{cx} {cy - 18}L{cx + 15} {cy - 9}V{cy + 9}L{cx} {cy + 18}L{cx - 15} {cy + 9}V{cy - 9}Z" stroke="{[TANG, BUTTER, SAGE, BLUSH][k % 4]}" stroke-width="2.4"/>'
-        b = f'<path d="{hx(62)}" fill="{BG2}" stroke="{rc}" stroke-width="{3 if tier > 1 else 1.5}" stroke-linejoin="round"/><path d="{hx(50)}" stroke="{LINE}" stroke-dasharray="3 4"/>{g_svg}'
-        if tier > 1:
-            b += f'<rect x="{cx + 26:.0f}" y="{cy - 66}" width="38" height="24" rx="12" fill="{rc}"/><text x="{cx + 45:.0f}" y="{cy - 49}" text-anchor="middle" class="m" font-size="12" fill="{BG}">x{tier}</text>'
-        body += (
-            f'<g class="flip" style="animation-delay:{.3 + k * .12:.2f}s,{2.5 + k * 1.3:.1f}s;transform-origin:{cx:.0f}px {cy}px">{b}</g>'
-            f'<text x="{cx:.0f}" y="{cy + 96}" text-anchor="middle" class="b rise" font-weight="700" font-size="15" fill="{TEXT}" style="animation-delay:{.5 + k * .12:.2f}s">{esc(ACH_NAMES.get(slug, slug.replace("-", " ").title()))}</text>'
+    horizontal = n <= 4
+    pad_x, gap_x, gap_y, top_y = 32, 16, 14, 78
+
+    if horizontal:
+        cols, rows, card_h = n, 1, 200
+    else:
+        cols, rows, card_h = 4, math.ceil(n / 4), 210
+
+    card_w = (W - 2 * pad_x - (cols - 1) * gap_x) / cols
+    H = top_y + rows * card_h + (rows - 1) * gap_y + 28
+    body = card(W, H, "GitHub Achievements", f"{len(achs)} UNLOCKED · OFFICIAL BADGE ART")
+    defs = (
+        '<defs><linearGradient id="ach-sh" x1="0" x2="1">'
+        '<stop offset="0" stop-color="#fff" stop-opacity="0"/>'
+        '<stop offset=".5" stop-color="#fff" stop-opacity=".075"/>'
+        '<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
+    )
+    cards_svg = ""
+    fallback_accs = [TANG, BUTTER, SAGE, BLUSH]
+
+    for k, item in enumerate(achs[:8]):
+        slug, tier = item[0], item[1]
+        img_url = item[2] if len(item) > 2 else ""
+        default_name = slug.replace("-", " ").title()
+        title, acc, criteria, badge_tag = ACH_META.get(
+            slug, (default_name, fallback_accs[k % 4], "GITHUB ACHIEVEMENT", "VERIFIED")
         )
-    css = ".flip{animation:fin 1s cubic-bezier(.34,1.56,.64,1) both,spin 12s ease-in-out infinite}@keyframes fin{from{opacity:0;transform:scale(.3) rotate(-40deg)}}@keyframes spin{0%,90%,100%{transform:scaleX(1)}93%{transform:scaleX(-1)}96%{transform:scaleX(1)}}"
-    doc("09-achievements.svg", W, H, body, css, fonts=("b7", "mo"))
+        rc = {2: "#C98A5B", 3: "#D6D2CB", 4: BUTTER}.get(min(tier, 4), acc)
+        tier_lbl = {1: "TIER I · UNLOCKED", 2: "BRONZE · x2", 3: "SILVER · x3", 4: "GOLD · x4"}.get(
+            min(tier, 4), f"TIER {tier} · x{tier}"
+        )
+
+        r, c = divmod(k, cols)
+        x = pad_x + c * (card_w + gap_x)
+        y = top_y + r * (card_h + gap_y)
+
+        defs += (
+            f'<clipPath id="ac-ck-{k}"><rect x="{x:.1f}" y="{y:.1f}" width="{card_w:.1f}" height="{card_h}" rx="16"/></clipPath>'
+            f'<radialGradient id="ac-gl-{k}" cx="50%" cy="50%" r="50%">'
+            f'<stop offset="0" stop-color="{acc}" stop-opacity=".28"/>'
+            f'<stop offset=".58" stop-color="{acc}" stop-opacity=".08"/>'
+            f'<stop offset="1" stop-color="{acc}" stop-opacity="0"/></radialGradient>'
+            f'<linearGradient id="ac-bg-{k}" x1="0" y1="0" x2="1" y2="1">'
+            f'<stop offset="0" stop-color="#1D1F24"/><stop offset="1" stop-color="#131518"/></linearGradient>'
+        )
+
+        img_b64 = fetch_badge_thumb_b64(img_url, size=144)
+
+        if horizontal:
+            bx = x + 82
+            by = y + card_h / 2
+            orb_r = 56
+            disc_r = 47
+            img_sz = 94
+            tx = x + 156
+            title_fs = 21 if n <= 3 else 17.5
+            tlines = wrap_lines("b8", title, title_fs, card_w - (tx - x) - 22, max_lines=2)
+
+            if img_b64:
+                emblem = f'<image href="{img_b64}" xlink:href="{img_b64}" x="{bx - img_sz / 2:.1f}" y="{by - img_sz / 2:.1f}" width="{img_sz}" height="{img_sz}" preserveAspectRatio="xMidYMid meet"/>'
+            else:
+                emblem = _ach_fallback_glyph(slug, bx, by, acc)
+
+            tier_chip = ""
+            if tier > 1:
+                tier_chip = (
+                    f'<rect x="{bx + 20:.1f}" y="{by - 56:.1f}" width="34" height="20" rx="10" fill="{rc}"/>'
+                    f'<text x="{bx + 37:.1f}" y="{by - 42:.1f}" text-anchor="middle" class="m" font-weight="700" font-size="10.5" fill="{INK}">x{tier}</text>'
+                )
+
+            title_y = y + (80 if len(tlines) == 1 else 68)
+            title_svg = "".join(
+                f'<text x="{tx:.1f}" y="{title_y + li * 24:.1f}" class="b" font-weight="800" font-size="{title_fs}" fill="{TEXT}">{esc(ln)}</text>'
+                for li, ln in enumerate(tlines)
+            )
+            crit_y = title_y + (24 if len(tlines) == 1 else 44)
+            tag_w = tw("mo", badge_tag, 9.5, 0.7) + 20
+            avail_w = card_w - (tx - x) - 20
+
+            tile = (
+                f'<g class="rise" style="animation-delay:{0.12 + k * 0.1:.2f}s">'
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{card_w:.1f}" height="{card_h}" rx="16" fill="url(#ac-bg-{k})" stroke="{LINE}"/>'
+                f'<g clip-path="url(#ac-ck-{k})">'
+                f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="88" fill="url(#ac-gl-{k})"/>'
+                f'<circle cx="{x + card_w - 18:.1f}" cy="{y + card_h - 14:.1f}" r="58" stroke="{acc}" stroke-opacity=".06" stroke-width="1.2"/>'
+                f'<circle cx="{x + card_w - 18:.1f}" cy="{y + card_h - 14:.1f}" r="38" stroke="{acc}" stroke-opacity=".06" stroke-width="1"/>'
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{card_w * 0.45:.1f}" height="{card_h}" fill="url(#ach-sh)" class="shine" style="animation-delay:{k * 0.9:.1f}s"/>'
+                f'</g>'
+                f'<rect x="{x + 18:.1f}" y="{y + 1:.1f}" width="46" height="3" rx="1.5" fill="{acc}"/>'
+                f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="{orb_r}" stroke="{rc}" stroke-opacity=".42" stroke-width="1.3" stroke-dasharray="6 5" class="orbit-spin"/>'
+                f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="{disc_r}" fill="{BG}" stroke="{acc}" stroke-opacity=".35" stroke-width="1.4"/>'
+                f'<g class="ach-float" style="animation-delay:{-k * 1.15:.2f}s">{emblem}</g>'
+                f'{tier_chip}'
+                f'<circle cx="{tx + 4:.1f}" cy="{y + 39:.1f}" r="3.5" fill="{acc}" class="breathe"/>'
+                f'<text x="{tx + 14:.1f}" y="{y + 42.5:.1f}" class="m" font-size="9.5" letter-spacing="1.1" fill="{acc}">{esc(tier_lbl)}</text>'
+                f'{title_svg}'
+                f'<text x="{tx:.1f}" y="{crit_y:.1f}" class="m" font-size="10" letter-spacing="0.4" fill="{MUTE}">{esc(criteria)}</text>'
+                f'<line x1="{tx:.1f}" y1="{y + 134:.1f}" x2="{x + card_w - 20:.1f}" y2="{y + 134:.1f}" stroke="{LINE}"/>'
+                f'<rect x="{tx:.1f}" y="{y + 148:.1f}" width="{min(avail_w, tag_w):.1f}" height="24" rx="7" fill="{acc}" fill-opacity=".12" stroke="{acc}" stroke-opacity=".38"/>'
+                f'<text x="{tx + 10:.1f}" y="{y + 163.5:.1f}" class="m" font-size="9.5" letter-spacing="0.7" fill="{acc}">{esc(badge_tag)}</text>'
+                f'<circle cx="{x + card_w - 28:.1f}" cy="{y + 160:.1f}" r="9" fill="{BG}" stroke="{acc}" stroke-opacity=".45"/>'
+                f'<path d="M{x + card_w - 32:.1f} {y + 160:.1f}l2.6 2.6 5.2-5.4" stroke="{acc}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
+                f'</g>'
+            )
+        else:
+            bx = x + card_w / 2
+            by = y + 66
+            img_sz = 78
+            tlines = wrap_lines("b8", title, 15.5, card_w - 28, max_lines=1)
+            if img_b64:
+                emblem = f'<image href="{img_b64}" xlink:href="{img_b64}" x="{bx - img_sz / 2:.1f}" y="{by - img_sz / 2:.1f}" width="{img_sz}" height="{img_sz}" preserveAspectRatio="xMidYMid meet"/>'
+            else:
+                emblem = _ach_fallback_glyph(slug, bx, by, acc)
+
+            tier_chip = ""
+            if tier > 1:
+                tier_chip = (
+                    f'<rect x="{x + card_w - 48:.1f}" y="{y + 12:.1f}" width="34" height="19" rx="9.5" fill="{rc}"/>'
+                    f'<text x="{x + card_w - 31:.1f}" y="{y + 25:.1f}" text-anchor="middle" class="m" font-weight="700" font-size="10" fill="{INK}">x{tier}</text>'
+                )
+
+            tile = (
+                f'<g class="rise" style="animation-delay:{0.08 + k * 0.08:.2f}s">'
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{card_w:.1f}" height="{card_h}" rx="15" fill="url(#ac-bg-{k})" stroke="{LINE}"/>'
+                f'<g clip-path="url(#ac-ck-{k})">'
+                f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="74" fill="url(#ac-gl-{k})"/>'
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{card_w * 0.45:.1f}" height="{card_h}" fill="url(#ach-sh)" class="shine" style="animation-delay:{k * 0.7:.1f}s"/>'
+                f'</g>'
+                f'<rect x="{x + 16:.1f}" y="{y + 1:.1f}" width="40" height="3" rx="1.5" fill="{acc}"/>'
+                f'{tier_chip}'
+                f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="45" stroke="{rc}" stroke-opacity=".42" stroke-width="1.2" stroke-dasharray="5 5" class="orbit-spin"/>'
+                f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="38" fill="{BG}" stroke="{acc}" stroke-opacity=".35" stroke-width="1.3"/>'
+                f'<g class="ach-float" style="animation-delay:{-k * 0.9:.2f}s">{emblem}</g>'
+                f'<text x="{bx:.1f}" y="{y + 136:.1f}" text-anchor="middle" class="b" font-weight="800" font-size="15.5" fill="{TEXT}">{esc(tlines[0])}</text>'
+                f'<text x="{bx:.1f}" y="{y + 156:.1f}" text-anchor="middle" class="m" font-size="9.5" fill="{MUTE}">{esc(criteria)}</text>'
+                f'<rect x="{bx - 58:.1f}" y="{y + 170:.1f}" width="116" height="22" rx="7" fill="{acc}" fill-opacity=".12" stroke="{acc}" stroke-opacity=".38"/>'
+                f'<text x="{bx:.1f}" y="{y + 184.5:.1f}" text-anchor="middle" class="m" font-size="9" letter-spacing="0.7" fill="{acc}">{esc(badge_tag)}</text>'
+                f'</g>'
+            )
+        cards_svg += tile
+
+    defs += "</defs>"
+    css = (
+        ".ach-float{animation:achfloat 4.2s ease-in-out infinite}"
+        "@keyframes achfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}"
+        ".orbit-spin{transform-box:fill-box;transform-origin:center;animation:orbspin 26s linear infinite}"
+        "@keyframes orbspin{to{transform:rotate(360deg)}}"
+    )
+    doc("09-achievements.svg", W, H, defs + body + cards_svg, css, fonts=("b7", "b8", "mo"))
     return True
 
 
