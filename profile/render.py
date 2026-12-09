@@ -490,9 +490,9 @@ def header(st):
         a0, a1 = k * per, (k + 1) * per
         t_in, t_out = a0 + per * .38, a0 + per * .97
         typing += (
-            f'<g class="ty{k}"><clipPath id="tc{k}"><rect class="tw{k}" x="{x0}" y="233" width="{wpx:.0f}" height="40"/></clipPath>'
-            f'<text x="{x0}" y="262" class="m" font-size="21" fill="{BUTTER}" clip-path="url(#tc{k})">{esc(r)}</text>'
-            f'<rect class="cu{k}" x="{x0}" y="240" width="11" height="27" fill="{TANG}"/></g>'
+            f'<g class="ty{k}"><clipPath id="tc{k}"><rect class="tw{k}" x="{x0}" y="195" width="{wpx:.0f}" height="40"/></clipPath>'
+            f'<text x="{x0}" y="224" class="m" font-size="21" fill="{BUTTER}" clip-path="url(#tc{k})">{esc(r)}</text>'
+            f'<rect class="cu{k}" x="{x0}" y="202" width="11" height="27" fill="{TANG}"/></g>'
         )
         steps_w = "".join(
             f"{a0 + (t_in - a0) * j / len(us):.2f}%{{width:{cum[j] + (16 if j == len(us) else 0):.0f}px}}"
@@ -508,8 +508,7 @@ def header(st):
             f".cu{k}{{animation:cu{k} {TD}s steps(1) infinite}}@keyframes cu{k}{{0%{{transform:translateX(0)}}{steps_x}{t_out:.2f}%{{transform:translateX(0)}}}}"
         )
     right = (
-        f'<text x="{x0}" y="132" class="m rise" font-size="15" fill="{MUTE}">~/github <tspan fill="{SAGE}">$</tspan> whoami</text>'
-        f'<text x="{x0 - 3}" y="208" class="b rise" font-weight="800" font-size="{name_size}" letter-spacing="-2" fill="{TEXT}" style="animation-delay:.15s">{esc(hdr_name)}</text>'
+        f'<text x="{x0 - 3}" y="166" class="b rise" font-weight="800" font-size="{name_size}" letter-spacing="-2" fill="{TEXT}">{esc(hdr_name)}</text>'
         + typing
     )
     chips = [
@@ -517,7 +516,7 @@ def header(st):
         ("cap", "The University of Faisalabad · BSSE"),
         ("bolt", "Focus: Autonomous Agents · GenAI · MCP · RAG · FastAPI"),
     ]
-    y = 322
+    y = 288
     for k, (ic, t) in enumerate(chips):
         if ic == "pin":
             g = f'<path d="M{x0 + 9} {y - 15}a6 6 0 0 1 6 6c0 5-6 11-6 11s-6-6-6-11a6 6 0 0 1 6-6z" stroke="{TANG}" stroke-width="1.8"/><circle cx="{x0 + 9}" cy="{y - 9}" r="2" fill="{TANG}"/>'
@@ -525,14 +524,14 @@ def header(st):
             g = f'<path d="M{x0} {y - 9}l9 -5l9 5l-9 5z" stroke="{BUTTER}" stroke-width="1.8" stroke-linejoin="round"/><path d="M{x0 + 4} {y - 6}v5c3 2 7 2 10 0v-5" stroke="{BUTTER}" stroke-width="1.8"/>'
         else:
             g = f'<path d="M{x0 + 11} {y - 16}l-7 9h5l-2 8l7 -10h-5z" fill="{SAGE}"/>'
-        right += f'<g class="rise" style="animation-delay:{.4 + k * .08:.2f}s">{g}<text x="{x0 + 30}" y="{y}" class="b" font-weight="500" font-size="17" fill="{MUTE}">{esc(t)}</text></g>'
-        y += 34
-    right += f'<rect x="{x0}" y="420" width="{W - 56 - x0}" height="1" fill="{LINE}"/>'
+        right += f'<g class="rise" style="animation-delay:{.25 + k * .08:.2f}s">{g}<text x="{x0 + 30}" y="{y}" class="b" font-weight="500" font-size="17" fill="{MUTE}">{esc(t)}</text></g>'
+        y += 36
+    right += f'<rect x="{x0}" y="402" width="{W - 56 - x0}" height="1" fill="{LINE}"/>'
     x = x0
     for k, (v, lab) in enumerate([(st["followers"], "followers"), (st["stars"], "stars"), (st["repos"], "repositories"), (st["total"], "contributions / yr")]):
         right += (
-            f'<g class="rise" style="animation-delay:{.7 + k * .08:.2f}s"><text x="{x}" y="472" class="b" font-weight="800" font-size="34" letter-spacing="-1" fill="{TEXT}">{v:,}</text>'
-            f'<text x="{x}" y="496" class="m" font-size="12" fill="{DIM}">{lab}</text></g>'
+            f'<g class="rise" style="animation-delay:{.55 + k * .08:.2f}s"><text x="{x}" y="458" class="b" font-weight="800" font-size="34" letter-spacing="-1" fill="{TEXT}">{v:,}</text>'
+            f'<text x="{x}" y="484" class="m" font-size="12" fill="{DIM}">{lab}</text></g>'
         )
         x += max(tw("b8", f"{v:,}", 34, -1), tw("mo", lab, 12)) + 44
     css = (
