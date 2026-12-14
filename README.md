@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/01-header.svg?v=3" width="100%" alt="Abdul Sami Uthwal — AI/ML & Software Engineer" />
 </p>
 
