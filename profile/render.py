@@ -908,10 +908,10 @@ def contrib(st):
     doc("06-contributions.svg", W, H, body, css, fonts=("b7", "mo"))
 
 
-# ─────────── 07 · ACTIVITY as a 3D extruded ribbon (Last 60 Days) ───────────
+# ─────────── 07 · ACTIVITY as a smooth 3D extruded wave (Last 30 Days) ───────────
 def activity(st):
     W, H = 1280, 410
-    raw = st["days"][-60:]
+    raw = st["days"][-30:]
     if len(raw) < 2:
         raw = st["days"]
     vals = [c for _, c in raw]
@@ -919,7 +919,26 @@ def activity(st):
     x0, x1, y1, ht = 90, W - 110, H - 64, 185
     dx, dy = 42, -30
     pts = [(x0 + (x1 - x0) * i / max(1, len(vals) - 1), y1 - ht * v / mx) for i, v in enumerate(vals)]
-    body = card(W, H, "Contribution Activity", "LAST 60 DAYS · 3D")
+
+    # Catmull-Rom spline sampling for a silky, non-overlapping 3D wave
+    spts = []
+    steps_per_seg = 6
+    n = len(pts)
+    for i in range(n - 1):
+        p0 = pts[max(0, i - 1)]
+        p1 = pts[i]
+        p2 = pts[i + 1]
+        p3 = pts[min(n - 1, i + 2)]
+        sub_count = steps_per_seg if i < n - 2 else steps_per_seg + 1
+        for s in range(sub_count):
+            t = s / steps_per_seg
+            t2, t3 = t * t, t * t * t
+            sx = 0.5 * ((2 * p1[0]) + (-p0[0] + p2[0]) * t + (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 + (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3)
+            sy = 0.5 * ((2 * p1[1]) + (-p0[1] + p2[1]) * t + (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 + (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3)
+            sy = max(y1 - ht, min(y1, sy))
+            spts.append((sx, sy))
+
+    body = card(W, H, "Contribution Activity", "LAST 30 DAYS · 3D")
     for k in range(10):
         x = x0 + (x1 - x0) * k / 9
         body += f'<path d="M{x:.0f} {y1}l{dx} {dy}" stroke="{LINE}"/>'
@@ -932,22 +951,22 @@ def activity(st):
             f'<text x="{x1 + dx + 10}" y="{y + dy + 4:.0f}" class="m" font-size="11" fill="{DIM}">{round(mx * k / 4)}</text>'
         )
     roofs = ""
-    for i in range(len(pts) - 1):
-        (xa, ya), (xb, yb) = pts[i], pts[i + 1]
-        hgt = (vals[i] + vals[i + 1]) / 2 / mx
-        col = (shade(BUTTER, .35 + .65 * hgt) if hgt < .5 else shade(TANG, .6 + .4 * hgt)) if hgt > 0 else "#24272B"
-        roofs += f'<path d="{poly([(xa, ya), (xb, yb), (xb + dx, yb + dy), (xa + dx, ya + dy)])}" fill="{col}" stroke="{BG}" stroke-width=".6"/>'
-    front = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in pts) + f"L{x1} {y1}L{x0} {y1}Z"
-    side = poly([pts[-1], (pts[-1][0] + dx, pts[-1][1] + dy), (x1 + dx, y1 + dy), (x1, y1)])
-    ridge = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
+    for i in range(len(spts) - 1):
+        (xa, ya), (xb, yb) = spts[i], spts[i + 1]
+        hgt = ((y1 - ya) + (y1 - yb)) / (2 * ht)
+        col = (shade(BUTTER, .35 + .65 * hgt) if hgt < .5 else shade(TANG, .6 + .4 * hgt)) if hgt > 0.01 else "#24272B"
+        roofs += f'<path d="{poly([(xa, ya), (xb, yb), (xb + dx, yb + dy), (xa + dx, ya + dy)])}" fill="{col}" stroke="{col}" stroke-width=".4"/>'
+    front = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in spts) + f"L{x1} {y1}L{x0} {y1}Z"
+    side = poly([spts[-1], (spts[-1][0] + dx, spts[-1][1] + dy), (x1 + dx, y1 + dy), (x1, y1)])
+    ridge = "M" + "L".join(f"{x:.1f} {y:.1f}" for x, y in spts)
     body += (
         f'<defs><linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{TANG}" stop-opacity=".55"/>'
         f'<stop offset="1" stop-color="{TANG}" stop-opacity=".05"/></linearGradient></defs>'
         f'<g class="up3">{roofs}<path d="{side}" fill="{shade(TANG, .35)}"/><path d="{front}" fill="url(#fr)"/>'
-        f'<path d="{ridge}" stroke="{BUTTER}" stroke-width="2.2" stroke-linejoin="round"/></g>'
+        f'<path d="{ridge}" stroke="{BUTTER}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>'
         f'<circle r="7" fill="{TEXT}" stroke="{TANG}" stroke-width="3"><animateMotion path="{ridge}" dur="8s" begin="1.6s" repeatCount="indefinite"/></circle>'
     )
-    for i in range(0, len(raw), 7):
+    for i in range(0, len(raw), 5):
         d_obj = dt.date.fromisoformat(raw[i][0])
         body += f'<text x="{pts[i][0]:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{d_obj:%d %b}</text>'
     pk = max(range(len(vals)), key=lambda i: vals[i])

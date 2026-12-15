@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/07-activity-apr.svg?v=3" width="100%" alt="Contribution activity — last 60 days 3D trend" />
+  <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/07-activity-apr.svg?v=4" width="100%" alt="Contribution activity — last 30 days smooth 3D wave" />
 </p>
 
 <p align="center">
