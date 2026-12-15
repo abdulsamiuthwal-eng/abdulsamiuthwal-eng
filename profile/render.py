@@ -908,30 +908,18 @@ def contrib(st):
     doc("06-contributions.svg", W, H, body, css, fonts=("b7", "mo"))
 
 
-# ─────────── 07 · ACTIVITY as a 3D extruded ribbon ───────────
+# ─────────── 07 · ACTIVITY as a 3D extruded ribbon (Last 60 Days) ───────────
 def activity(st):
     W, H = 1280, 410
-    raw = [d for d in st["days"] if d[0] >= "2026-04-01"][-(52 * 7):]
-    if len(raw) < 30:
+    raw = st["days"][-60:]
+    if len(raw) < 2:
         raw = st["days"]
-    by_m = {}
-    for ds, c in raw:
-        ym = ds[:7]
-        by_m[ym] = by_m.get(ym, 0) + c
-    months = sorted(by_m.items())
-    # Skip leading zero months before the user's first active month
-    first_nz = next((i for i, (_, v) in enumerate(months) if v > 0), 0)
-    months = months[first_nz:]
-    if len(months) < 2:
-        months = sorted(by_m.items())[-2:]
-    vals = [v for _, v in months]
+    vals = [c for _, c in raw]
     mx = max(vals) or 1
     x0, x1, y1, ht = 90, W - 110, H - 64, 185
     dx, dy = 42, -30
-    pts = [(x0 + (x1 - x0) * i / (len(vals) - 1), y1 - ht * v / mx) for i, v in enumerate(vals)]
-    start_d = dt.date.fromisoformat(f"{months[0][0]}-01")
-    sub_lbl = f"{start_d:%b %Y} – PRESENT · MONTHLY · 3D".upper()
-    body = card(W, H, "Contribution Activity", sub_lbl)
+    pts = [(x0 + (x1 - x0) * i / max(1, len(vals) - 1), y1 - ht * v / mx) for i, v in enumerate(vals)]
+    body = card(W, H, "Contribution Activity", "LAST 60 DAYS · 3D")
     for k in range(10):
         x = x0 + (x1 - x0) * k / 9
         body += f'<path d="M{x:.0f} {y1}l{dx} {dy}" stroke="{LINE}"/>'
@@ -959,14 +947,9 @@ def activity(st):
         f'<path d="{ridge}" stroke="{BUTTER}" stroke-width="2.2" stroke-linejoin="round"/></g>'
         f'<circle r="7" fill="{TEXT}" stroke="{TANG}" stroke-width="3"><animateMotion path="{ridge}" dur="8s" begin="1.6s" repeatCount="indefinite"/></circle>'
     )
-    last_lx = -999
-    for i, (ym, _) in enumerate(months):
-        d_obj = dt.date.fromisoformat(f"{ym}-01")
-        lx = pts[i][0]
-        if lx - last_lx >= 52:
-            lbl = f"{d_obj:%b} '{d_obj:%y}" if (i == 0 or i == len(months) - 1 or d_obj.month == 1) else f"{d_obj:%b}"
-            body += f'<text x="{lx:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{lbl}</text>'
-            last_lx = lx
+    for i in range(0, len(raw), 7):
+        d_obj = dt.date.fromisoformat(raw[i][0])
+        body += f'<text x="{pts[i][0]:.0f}" y="{y1 + 26}" text-anchor="middle" class="m" font-size="11" fill="{DIM}">{d_obj:%d %b}</text>'
     pk = max(range(len(vals)), key=lambda i: vals[i])
     px_, py_ = pts[pk]
     pk_lbl = f"peak · {vals[pk]}"
