@@ -126,7 +126,7 @@
 </details>
 
 <details>
-<summary><b>🏅 Live Credly Badges (<!--CREDLY_COUNT-->15<!--/CREDLY_COUNT-->) & Verified Certifications Hub (85 Records)</b></summary>
+<summary><b>🏅 Live Credly Badges (<!--CREDLY_COUNT-->16<!--/CREDLY_COUNT-->) & Verified Certifications Hub (85 Records)</b></summary>
 
 <br/>
 
@@ -138,21 +138,22 @@
 
 | # | Verified Digital Badge | Issuer | Issued | Verify |
 |:-:|:---|:---|:---|:---|
-| 1 | **AI Literacy** | IBM SkillsBuild | Nov 24, 2026 | [Verify Badge ↗](https://www.credly.com/badges/8af18e3d-230e-43fa-b099-210523f335f9) |
-| 2 | **Google IT Automation with Python Professional Certificate(v.1)** | Google · Coursera | Nov 24, 2026 | [Verify Badge ↗](https://www.credly.com/badges/6a83a169-e055-4b15-89fa-6fe6cc000104) |
-| 3 | **AWS Educate Introduction to Generative AI - Training Badge** | AWS | Nov 21, 2026 | [Verify Badge ↗](https://www.credly.com/badges/5027846b-54ef-4371-830f-7d7f4779c420) |
-| 4 | **Getting Started with Generative AI** | IBM SkillsBuild | Nov 21, 2026 | [Verify Badge ↗](https://www.credly.com/badges/f6401e82-f3d6-4767-b885-de2f9a14c8d5) |
-| 5 | **Google Advanced Data Analytics Professional Certificate(v.2)** | Google · Coursera | Aug 14, 2026 | [Verify Badge ↗](https://www.credly.com/badges/d1554165-2600-4bed-b446-8149cdaf0985) |
-| 6 | **Google Prompting Essentials** | Google · Coursera | Aug 07, 2026 | [Verify Badge ↗](https://www.credly.com/badges/2e23f984-1c07-4f22-81bf-bd6656dd1ac8) |
-| 7 | **Introduction to Data Science** | Cisco | Aug 02, 2026 | [Verify Badge ↗](https://www.credly.com/badges/b15b6f42-cee8-4255-ad99-2c01467bf72f) |
-| 8 | **Google AI for App Building** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/43bd43ca-b9fd-4e87-90d0-2428b6ae1e81) |
-| 9 | **Google AI for Brainstorming and Planning** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/da7ac200-e4db-45b7-a834-fcef15154429) |
-| 10 | **Google AI for Content Creation** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/9af30622-26b1-4228-96f6-d5e110eef5e4) |
-| 11 | **Google AI for Data Analysis** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/122f85ad-0c2a-44e8-9661-62f4627c0979) |
-| 12 | **Google AI for Research and Insights** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/16a164a2-5986-4224-b9a2-cf8c8cee3fdb) |
-| 13 | **Google AI for Writing and Communicating** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/74d7bc77-450d-4c8e-8e5b-78c36b64845a) |
-| 14 | **Google AI Essentials V1** | Google · Coursera | Jul 31, 2026 | [Verify Badge ↗](https://www.credly.com/badges/38c57e20-4c47-4ac6-891b-926b0501cb7d) |
-| 15 | **Google AI Fundamentals** | Google · Coursera | Jul 15, 2026 | [Verify Badge ↗](https://www.credly.com/badges/d5a5fe3d-7543-4b6c-ab6b-47d37607c024) |
+| 1 | **Google Data Analytics Professional Certificate(v.3)** | Google · Coursera | Dec 16, 2026 | [Verify Badge ↗](https://www.credly.com/badges/f8b0c251-3df6-49ec-8fc0-d2fa9d1620ee) |
+| 2 | **AI Literacy** | IBM SkillsBuild | Nov 24, 2026 | [Verify Badge ↗](https://www.credly.com/badges/8af18e3d-230e-43fa-b099-210523f335f9) |
+| 3 | **Google IT Automation with Python Professional Certificate(v.1)** | Google · Coursera | Nov 24, 2026 | [Verify Badge ↗](https://www.credly.com/badges/6a83a169-e055-4b15-89fa-6fe6cc000104) |
+| 4 | **AWS Educate Introduction to Generative AI - Training Badge** | AWS | Nov 21, 2026 | [Verify Badge ↗](https://www.credly.com/badges/5027846b-54ef-4371-830f-7d7f4779c420) |
+| 5 | **Getting Started with Generative AI** | IBM SkillsBuild | Nov 21, 2026 | [Verify Badge ↗](https://www.credly.com/badges/f6401e82-f3d6-4767-b885-de2f9a14c8d5) |
+| 6 | **Google Advanced Data Analytics Professional Certificate(v.2)** | Google · Coursera | Aug 14, 2026 | [Verify Badge ↗](https://www.credly.com/badges/d1554165-2600-4bed-b446-8149cdaf0985) |
+| 7 | **Google Prompting Essentials** | Google · Coursera | Aug 07, 2026 | [Verify Badge ↗](https://www.credly.com/badges/2e23f984-1c07-4f22-81bf-bd6656dd1ac8) |
+| 8 | **Introduction to Data Science** | Cisco | Aug 02, 2026 | [Verify Badge ↗](https://www.credly.com/badges/b15b6f42-cee8-4255-ad99-2c01467bf72f) |
+| 9 | **Google AI for App Building** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/43bd43ca-b9fd-4e87-90d0-2428b6ae1e81) |
+| 10 | **Google AI for Brainstorming and Planning** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/da7ac200-e4db-45b7-a834-fcef15154429) |
+| 11 | **Google AI for Content Creation** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/9af30622-26b1-4228-96f6-d5e110eef5e4) |
+| 12 | **Google AI for Data Analysis** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/122f85ad-0c2a-44e8-9661-62f4627c0979) |
+| 13 | **Google AI for Research and Insights** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/16a164a2-5986-4224-b9a2-cf8c8cee3fdb) |
+| 14 | **Google AI for Writing and Communicating** | Google · Coursera | Aug 01, 2026 | [Verify Badge ↗](https://www.credly.com/badges/74d7bc77-450d-4c8e-8e5b-78c36b64845a) |
+| 15 | **Google AI Essentials V1** | Google · Coursera | Jul 31, 2026 | [Verify Badge ↗](https://www.credly.com/badges/38c57e20-4c47-4ac6-891b-926b0501cb7d) |
+| 16 | **Google AI Fundamentals** | Google · Coursera | Jul 15, 2026 | [Verify Badge ↗](https://www.credly.com/badges/d5a5fe3d-7543-4b6c-ab6b-47d37607c024) |
 
 <!--CREDLY_TABLE_END-->
 

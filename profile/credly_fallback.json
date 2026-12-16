@@ -1,6 +1,354 @@
 {
   "data": [
     {
+      "id": "f8b0c251-3df6-49ec-8fc0-d2fa9d1620ee",
+      "expires_at_date": null,
+      "issued_at_date": "2026-12-16",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-12-16T03:01:01.798-06:00",
+      "expires_at": null,
+      "issued_at": "2026-12-16T03:01:01.000-06:00",
+      "last_updated_at": "2026-12-16T03:01:01.836-06:00",
+      "updated_at": "2026-12-16T03:01:01.836-06:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "language": "en",
+      "issuer": {
+        "summary": "issued by Coursera",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "cf5f3974-a5cc-4bd2-aefb-11d5a13e3c44",
+        "description": "This course is offered through Coursera, which is an ACE Authorized Instructional Platform. The course objective is to prepare learners for a career in the high growth field of data analytics with professional training designed by Google and hosted on Coursera. Students will gain in-demand skills preparing them for an entry-level job.",
+        "global_activity_url": "https://www.acenet.edu/National-Guide/Pages/Course.aspx?cid=e51ac7c6-47c5-f011-bbd3-6045bd003e28&oid=49ddc095-0bdc-ea11-a813-000d3a33232a",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Google Data Analytics Professional Certificate(v.3)",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "google-data-analytics-professional-certificate-v-3",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": true,
+        "updated_at": "2026-09-30T08:53:55.829-05:00",
+        "level": "Foundational",
+        "time_to_earn": "Months",
+        "cost": null,
+        "type_category": "Validation",
+        "language": "en",
+        "image": {
+          "id": "7f02e32a-a1d9-4948-8be5-d05902fbdb3b",
+          "url": "https://images.credly.com/images/7f02e32a-a1d9-4948-8be5-d05902fbdb3b/blob"
+        },
+        "image_url": "https://images.credly.com/images/7f02e32a-a1d9-4948-8be5-d05902fbdb3b/blob",
+        "url": "https://www.credly.com/org/coursera/badge/google-data-analytics-professional-certificate-v-3",
+        "owner_vanity_slug": "coursera",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "0e76b53a-40af-414b-864c-9ae4b9b4b3d9",
+            "name": "Google Digital Marketing & E-commerce Professional Certificate(v.2)",
+            "image": {
+              "id": "88d946d8-1850-43a5-a1b6-d4ce600cecb0",
+              "url": "https://images.credly.com/images/88d946d8-1850-43a5-a1b6-d4ce600cecb0/blob"
+            },
+            "image_url": "https://images.credly.com/images/88d946d8-1850-43a5-a1b6-d4ce600cecb0/blob",
+            "updated_at": "2026-09-30T13:49:58.595Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-digital-marketing-e-commerce-professional-ce.2"
+          },
+          {
+            "id": "740c6803-e716-4f4b-9e0b-9c1de5071142",
+            "name": "Google Project Management Professional Certificate(v.3)",
+            "image": {
+              "id": "111b3ac7-c140-46e4-9c56-49689a7c71e6",
+              "url": "https://images.credly.com/images/111b3ac7-c140-46e4-9c56-49689a7c71e6/blob"
+            },
+            "image_url": "https://images.credly.com/images/111b3ac7-c140-46e4-9c56-49689a7c71e6/blob",
+            "updated_at": "2026-09-30T13:51:41.069Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-project-management-professional-certificate-.2"
+          },
+          {
+            "id": "d7e87fb8-5f35-4dac-8582-be2a3e405662",
+            "name": "Google Business Intelligence Professional Certificate(v.2)",
+            "image": {
+              "id": "9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0",
+              "url": "https://images.credly.com/images/9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0/blob"
+            },
+            "image_url": "https://images.credly.com/images/9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0/blob",
+            "updated_at": "2026-09-30T13:58:25.255Z",
+            "url": "https://www.credly.com/org/coursera/badge/google-business-intelligence-professional-certifica"
+          }
+        ],
+        "alignments": [
+          {
+            "id": "bba678d3-b66c-435b-b5c8-d89de1b29e56",
+            "name": "European Higher Education Requirements",
+            "url": "https://www.fibaa.org/en/accreditation-certification/certification-of-continuing-education-courses/",
+            "description": "Higher Education Institutions within the European Higher Education Area are obligated to recognize prior learning and non-formal learning experience, accepting up to a certain amount from non-university modules, provided there are no major differences in learning outcomes. Specific acceptance and applicability may vary by institution."
+          },
+          {
+            "id": "0e869787-f5da-4bb9-ab4d-24b22c53ba8a",
+            "name": "ECTS Endorsement Level, Credit Hours & Workload",
+            "url": "https://www.coursera.support/s/article/learner-000002117-ECTS-credit-recommendation-FAQs?language=en_US",
+            "description": "The learning outcomes and skills acquired can be recognized as modules in subsequent educational courses, with a recommendation for recognition at EQF levels 5 and 6 for their designated ECTS credits. This certificate includes a workload of approximately 187 learning hours, providing a comprehensive learning experience."
+          }
+        ],
+        "badge_template_activities": [
+          {
+            "id": "d374bbc9-327c-4b93-bad2-1a1ff1a78622",
+            "activity_type": "Education Experience",
+            "required_badge_template_id": null,
+            "title": "Instructional strategies include: audio visual materials, case studies, laboratory, discussion, practical exercises, lectures.",
+            "url": null
+          },
+          {
+            "id": "f69c2fb9-d33d-4cb2-a47e-88f96706b161",
+            "activity_type": "Assessment",
+            "required_badge_template_id": null,
+            "title": "The methods of assessment include quizzes, with a minimum passing score of 80%.",
+            "url": null
+          }
+        ],
+        "endorsements": [
+          {
+            "id": "dce896d2-92d9-4a2e-9622-a4a02f4c133c",
+            "description": "This credential has been successfully certified by the Foundation for International Business Administration Accreditation and is recommended for recognition of up to 7 ECTS credits. For more information about FIBAA, visit www.fibaa.org.",
+            "url": "https://www.fibaa.org/",
+            "endorser": {
+              "id": "23620230-6ea2-4853-8d1b-f75b3cdc9a79",
+              "url": "https://www.credly.com/org/fibba",
+              "name": "FIBAA",
+              "image": {
+                "id": "489cee36-ad88-4819-887a-b47ef3c39064",
+                "url": "https://images.credly.com/images/489cee36-ad88-4819-887a-b47ef3c39064/blob.png"
+              },
+              "image_url": "https://images.credly.com/images/489cee36-ad88-4819-887a-b47ef3c39064/blob.png"
+            }
+          },
+          {
+            "id": "287b4ad8-fa4e-4766-9388-0c68ace24c6e",
+            "description": "This credential has been successfully evaluated by the American Council on Education for college credit. It is recommended for a total of 13 college credits. For more information about ACE Learning Evaluations, visit www.acenet.edu.",
+            "url": "https://www.acenet.edu/National-Guide/Pages/Course.aspx?cid=e51ac7c6-47c5-f011-bbd3-6045bd003e28&oid=49ddc095-0bdc-ea11-a813-000d3a33232a",
+            "endorser": {
+              "id": "775db26b-6444-410d-b704-ac99df9cdb00",
+              "url": "https://www.credly.com/org/american-council-on-education-credit",
+              "name": "American Council on Education",
+              "image": {
+                "id": "caa9de8d-f0eb-4d64-ae5a-94f31e588ebb",
+                "url": "https://images.credly.com/images/caa9de8d-f0eb-4d64-ae5a-94f31e588ebb/blob"
+              },
+              "image_url": "https://images.credly.com/images/caa9de8d-f0eb-4d64-ae5a-94f31e588ebb/blob"
+            }
+          }
+        ],
+        "skills": [
+          {
+            "id": "28e7bb51-83c8-41d9-8d70-e487582f26da",
+            "name": "Case Studies",
+            "vanity_slug": "case-studies",
+            "canonical": true
+          },
+          {
+            "id": "84881364-7068-4298-845e-901cbac7d7ca",
+            "name": "Communication Skills",
+            "vanity_slug": "communication-skills",
+            "canonical": true
+          },
+          {
+            "id": "6bbc97cf-fe77-4463-80ab-6df4914a939a",
+            "name": "Data Analysis",
+            "vanity_slug": "data-analysis",
+            "canonical": true
+          },
+          {
+            "id": "b7264bca-61a9-4c8c-a60b-a9fdae5b6dda",
+            "name": "Data Cleansing",
+            "vanity_slug": "data-cleansing",
+            "canonical": true
+          },
+          {
+            "id": "52148d5b-9606-459f-b856-853172db4a84",
+            "name": "Data Ethics",
+            "vanity_slug": "data-ethics",
+            "canonical": true
+          },
+          {
+            "id": "1def8640-c7f5-4a5c-924a-7b18f3d45c02",
+            "name": "Data Presentation",
+            "vanity_slug": "data-presentation",
+            "canonical": true
+          },
+          {
+            "id": "27dcadc9-3b44-42c6-ac48-a618835e8fca",
+            "name": "Data Storytelling",
+            "vanity_slug": "data-storytelling",
+            "canonical": true
+          },
+          {
+            "id": "e6796d03-664f-4b0f-9b6a-3bd5416ae700",
+            "name": "Data Structures",
+            "vanity_slug": "data-structures",
+            "canonical": true
+          },
+          {
+            "id": "385e0532-aa1a-495b-9c38-e4cb55470f33",
+            "name": "Data Validation",
+            "vanity_slug": "data-validation",
+            "canonical": true
+          },
+          {
+            "id": "f7d62d7d-1b77-4c1e-8df0-14756de6d6a8",
+            "name": "Data Visualization",
+            "vanity_slug": "data-visualization",
+            "canonical": true
+          },
+          {
+            "id": "4d0e6e80-ad4d-4155-9bb6-1e65d8b48d46",
+            "name": "Discussion Facilitation",
+            "vanity_slug": "discussion-facilitation",
+            "canonical": true
+          },
+          {
+            "id": "2721077b-40ec-4a64-9ec1-984212a9f499",
+            "name": "File Management",
+            "vanity_slug": "file-management",
+            "canonical": true
+          },
+          {
+            "id": "f8810aaa-35cf-4e97-8ef2-0f5b0d2444ee",
+            "name": "Giving Presentations",
+            "vanity_slug": "giving-presentations",
+            "canonical": true
+          },
+          {
+            "id": "c1959655-868a-49d3-94a2-20e8891b8c9d",
+            "name": "Interactive Data Visualization",
+            "vanity_slug": "interactive-data-visualization",
+            "canonical": false
+          },
+          {
+            "id": "f7e860ca-a2c9-4f04-a575-260b5c5e9d4c",
+            "name": "Interviewing Skills",
+            "vanity_slug": "interviewing-skills",
+            "canonical": true
+          },
+          {
+            "id": "f070ffd3-1c37-49a2-ae8f-58407a652ed9",
+            "name": "Introduction To Data Analytics",
+            "vanity_slug": "introduction-to-data-analytics",
+            "canonical": false
+          },
+          {
+            "id": "bb9885b6-9cfb-4d23-bf24-c9ee89015771",
+            "name": "Introduction To Databases",
+            "vanity_slug": "introduction-to-databases",
+            "canonical": false
+          },
+          {
+            "id": "afcacda3-4e24-49ba-9e93-e17187d30149",
+            "name": "Learning Development",
+            "vanity_slug": "learning-development.3f92e162",
+            "canonical": true
+          },
+          {
+            "id": "b42254e8-a9ff-41ae-8b3b-ba80d889afc2",
+            "name": "Lifelong Learning",
+            "vanity_slug": "lifelong-learning",
+            "canonical": true
+          },
+          {
+            "id": "3f95a408-81fb-4404-ab90-5f2c4f4c45b2",
+            "name": "Object Oriented Programming (OOP)",
+            "vanity_slug": "object-oriented-programming-oop.1ff6bda4",
+            "canonical": true
+          },
+          {
+            "id": "11c2f7e9-441a-49f3-9445-cbaa32f7c472",
+            "name": "Professionalism",
+            "vanity_slug": "professionalism",
+            "canonical": true
+          },
+          {
+            "id": "7037d210-d694-4509-973f-0454b6c7998e",
+            "name": "Sampling (Statistics)",
+            "vanity_slug": "sampling-statistics",
+            "canonical": false
+          },
+          {
+            "id": "8adc3690-38d0-4d63-86d5-378139703c94",
+            "name": "Spreadsheet Software",
+            "vanity_slug": "spreadsheet-software",
+            "canonical": false
+          },
+          {
+            "id": "c9113ad1-6177-4204-9feb-a5f9d4c147af",
+            "name": "Stakeholders Communications",
+            "vanity_slug": "stakeholders-communications",
+            "canonical": false
+          },
+          {
+            "id": "8c27ea03-2209-4860-a102-93ae1d1855fb",
+            "name": "Web Presence",
+            "vanity_slug": "web-presence",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "7f02e32a-a1d9-4948-8be5-d05902fbdb3b",
+        "url": "https://images.credly.com/images/7f02e32a-a1d9-4948-8be5-d05902fbdb3b/blob"
+      },
+      "image_url": "https://images.credly.com/images/7f02e32a-a1d9-4948-8be5-d05902fbdb3b/blob",
+      "evidence": []
+    },
+    {
       "id": "8af18e3d-230e-43fa-b099-210523f335f9",
       "expires_at_date": null,
       "issued_at_date": "2026-11-24",
@@ -127,6 +475,13 @@
         "alignments": [],
         "badge_template_activities": [
           {
+            "id": "8225d47d-46c6-4ab7-aec4-c6ac333cf4af",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Complete AI Literacy, a prescribed set of modules designed by IBM.",
+            "url": null
+          },
+          {
             "id": "80fbb5cd-a99a-43ec-b606-524ddb061db5",
             "activity_type": "Assessment",
             "required_badge_template_id": null,
@@ -134,11 +489,11 @@
             "url": null
           },
           {
-            "id": "0e59fc50-cce9-4c77-a37c-f2622aa941ca",
-            "activity_type": "Member",
+            "id": "e3785d0e-d34a-4d1b-a824-2485ce208340",
+            "activity_type": "Other",
             "required_badge_template_id": null,
-            "title": "This digital credential is available to registered users of IBM SkillsBuild:",
-            "url": null
+            "title": "High school students and educators can complete the learning here.",
+            "url": "http://ibm.biz/BdeRe7"
           },
           {
             "id": "db2687c1-c1d6-46cd-8ea2-086d9b27d139",
@@ -148,18 +503,11 @@
             "url": "http://ibm.biz/BdeReN"
           },
           {
-            "id": "8225d47d-46c6-4ab7-aec4-c6ac333cf4af",
-            "activity_type": "Course",
+            "id": "0e59fc50-cce9-4c77-a37c-f2622aa941ca",
+            "activity_type": "Member",
             "required_badge_template_id": null,
-            "title": "Complete AI Literacy, a prescribed set of modules designed by IBM.",
+            "title": "This digital credential is available to registered users of IBM SkillsBuild:",
             "url": null
-          },
-          {
-            "id": "e3785d0e-d34a-4d1b-a824-2485ce208340",
-            "activity_type": "Other",
-            "required_badge_template_id": null,
-            "title": "High school students and educators can complete the learning here.",
-            "url": "http://ibm.biz/BdeRe7"
           }
         ],
         "endorsements": [],
@@ -369,16 +717,16 @@
         "related_badge_templates": [],
         "alignments": [
           {
-            "id": "5f810ad6-012b-421c-9660-755757edca04",
-            "name": "European Higher Education Requirements",
-            "url": "https://www.fibaa.org/en/accreditation-certification/certification-of-continuing-education-courses/",
-            "description": "Higher Education Institutions within the European Higher Education Area are obligated to recognize prior learning and non-formal learning experience, accepting up to a certain amount from non-university modules, provided there are no major differences in learning outcomes. Specific acceptance and applicability may vary by institution."
-          },
-          {
             "id": "d13d6d2f-4ca9-4ca0-9d74-67888b17ec43",
             "name": "ECTS Endorsement Level, Credit Hours & Workload",
             "url": "https://www.coursera.support/s/article/learner-000002117-ECTS-credit-recommendation-FAQs?language=en_US",
             "description": "The learning outcomes and skills acquired can be recognized as modules in subsequent educational courses, with a recommendation for recognition at EQF levels 5 and 6 for their designated ECTS credits. This certificate includes a workload of approximately 113 learning hours, providing a comprehensive learning experience."
+          },
+          {
+            "id": "5f810ad6-012b-421c-9660-755757edca04",
+            "name": "European Higher Education Requirements",
+            "url": "https://www.fibaa.org/en/accreditation-certification/certification-of-continuing-education-courses/",
+            "description": "Higher Education Institutions within the European Higher Education Area are obligated to recognize prior learning and non-formal learning experience, accepting up to a certain amount from non-university modules, provided there are no major differences in learning outcomes. Specific acceptance and applicability may vary by institution."
           }
         ],
         "badge_template_activities": [
@@ -761,17 +1109,17 @@
             "url": null
           },
           {
-            "id": "e554c7e2-77ef-481f-a53a-1cdebd650953",
-            "activity_type": "Member",
-            "required_badge_template_id": null,
-            "title": "This digital credential is available to learners registered with an organization implementing an IBM SkillsBuild program.",
-            "url": null
-          },
-          {
             "id": "2038813c-4b4b-496c-ac1a-510cb293137c",
             "activity_type": "Assessment",
             "required_badge_template_id": null,
             "title": "Pass the assessments with a score of 80% or higher.",
+            "url": null
+          },
+          {
+            "id": "e554c7e2-77ef-481f-a53a-1cdebd650953",
+            "activity_type": "Member",
+            "required_badge_template_id": null,
+            "title": "This digital credential is available to learners registered with an organization implementing an IBM SkillsBuild program.",
             "url": null
           }
         ],
@@ -2922,9 +3270,9 @@
     }
   ],
   "metadata": {
-    "count": 15,
+    "count": 16,
     "current_page": 1,
-    "total_count": 15,
+    "total_count": 16,
     "total_pages": 1,
     "per": 48,
     "previous_page_url": null,
