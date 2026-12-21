@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="./profile/cards/06-contributions.svg" width="100%" alt="Contribution graph — Contribution Tetris" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/abdulsamiuthwal-eng/abdulsamiuthwal-eng/main/profile/cards/02-about.svg?v=2" width="100%" alt="About Abdul Sami Uthwal — live intro" />
 </p>
 
@@ -21,10 +25,6 @@
 
 <p align="center">
   <img src="./profile/cards/05-streak.svg" width="100%" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img src="./profile/cards/06-contributions.svg" width="100%" alt="Contribution graph — Contribution Tetris" />
 </p>
 
 <p align="center">
