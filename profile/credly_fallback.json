@@ -1,6 +1,223 @@
 {
   "data": [
     {
+      "id": "8f6645bd-2a39-4d00-bb27-d2f71428cdcb",
+      "expires_at_date": null,
+      "issued_at_date": "2026-12-27",
+      "issued_to": "Abdul Sami",
+      "locale": "en",
+      "public": true,
+      "state": "accepted",
+      "translate_metadata": false,
+      "accepted_at": "2026-12-27T09:44:31.537-06:00",
+      "expires_at": null,
+      "issued_at": "2026-12-27T09:44:31.000-06:00",
+      "last_updated_at": "2026-12-27T09:44:31.580-06:00",
+      "updated_at": "2026-12-27T09:44:31.580-06:00",
+      "earner_path": "/users/abdul-sami-uthwal",
+      "earner_photo_url": "https://images.credly.com/images/0bf78f21-9f67-4381-a6de-fc17d1370031/github_profile.png",
+      "is_private_badge": false,
+      "user_is_earner": false,
+      "printable": true,
+      "issuer": {
+        "summary": "issued by Coursera and authorized by IBM",
+        "entities": [
+          {
+            "label": "Issued by",
+            "primary": true,
+            "entity": {
+              "type": "Organization",
+              "id": "ede32dcc-9168-4563-9352-8725936d5231",
+              "name": "Coursera",
+              "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+              "vanity_url": "https://www.credly.com/org/coursera",
+              "internationalize_badge_templates": true,
+              "share_to_ziprecruiter": true,
+              "twitter_url": "https://twitter.com/coursera",
+              "verified": false
+            }
+          },
+          {
+            "label": "Authorized by",
+            "primary": false,
+            "entity": {
+              "type": "Organization",
+              "id": "d5a90a02-5fe7-4915-a42d-8273c91cab0f",
+              "name": "IBM",
+              "url": "https://www.credly.com/api/v1/organizations/d5a90a02-5fe7-4915-a42d-8273c91cab0f",
+              "vanity_url": "https://www.credly.com/org/ibm",
+              "internationalize_badge_templates": false,
+              "share_to_ziprecruiter": false,
+              "twitter_url": "https://twitter.com/IBM",
+              "verified": false
+            }
+          }
+        ]
+      },
+      "badge_template": {
+        "id": "c54deb48-bf8a-4705-9453-6a09926ce8cd",
+        "description": "The badge earner has demonstrated an understanding of the fundamentals of Retrieval-Augmented Generation (RAG), and can explain how RAG enhances information retrieval and the quality of LLM responses. They can build interactive RAG applications using LangChain or LlamaIndex with a Gradio-based user interface. Furthermore, they can compare and contrast LangChain and LlamaIndex, making informed decisions about which framework best suits general project goals and design philosophies.",
+        "global_activity_url": "https://www.coursera.org/learn/build-rag-applications-get-started?utm_source=IBM&utm_medium=institutions&utm_campaign=IBMBadge",
+        "earn_this_badge_url": null,
+        "enable_earn_this_badge": false,
+        "enable_detail_attribute_visibility": true,
+        "job_board_url": null,
+        "name": "Build RAG Applications: Get Started",
+        "public": true,
+        "recipient_type": "User",
+        "vanity_slug": "build-rag-applications-get-started",
+        "show_badge_lmi": false,
+        "show_skill_tag_links": true,
+        "settings_enable_related_badges": true,
+        "translatable": false,
+        "updated_at": "2025-10-22T08:59:13.151-05:00",
+        "level": "Intermediate",
+        "time_to_earn": "Hours",
+        "cost": "Paid",
+        "type_category": "Validation",
+        "image": {
+          "id": "5f826bbb-5028-4ed0-aa9b-f5d402f96a0b",
+          "url": "https://images.credly.com/images/5f826bbb-5028-4ed0-aa9b-f5d402f96a0b/Coursera_20Build_20RAG_20Applications_20Get_20Started.png"
+        },
+        "image_url": "https://images.credly.com/images/5f826bbb-5028-4ed0-aa9b-f5d402f96a0b/Coursera_20Build_20RAG_20Applications_20Get_20Started.png",
+        "url": "https://www.credly.com/org/coursera/badge/build-rag-applications-get-started",
+        "owner_vanity_slug": "ibm",
+        "badge_template_earnable": false,
+        "recommendable": true,
+        "issuer": {
+          "summary": "issued by Coursera and authorized by IBM",
+          "entities": [
+            {
+              "label": "Issued by",
+              "primary": true,
+              "entity": {
+                "type": "Organization",
+                "id": "ede32dcc-9168-4563-9352-8725936d5231",
+                "name": "Coursera",
+                "url": "https://www.credly.com/api/v1/organizations/ede32dcc-9168-4563-9352-8725936d5231",
+                "vanity_url": "https://www.credly.com/org/coursera",
+                "internationalize_badge_templates": true,
+                "share_to_ziprecruiter": true,
+                "twitter_url": "https://twitter.com/coursera",
+                "verified": false
+              }
+            },
+            {
+              "label": "Authorized by",
+              "primary": false,
+              "entity": {
+                "type": "Organization",
+                "id": "d5a90a02-5fe7-4915-a42d-8273c91cab0f",
+                "name": "IBM",
+                "url": "https://www.credly.com/api/v1/organizations/d5a90a02-5fe7-4915-a42d-8273c91cab0f",
+                "vanity_url": "https://www.credly.com/org/ibm",
+                "internationalize_badge_templates": false,
+                "share_to_ziprecruiter": false,
+                "twitter_url": "https://twitter.com/IBM",
+                "verified": false
+              }
+            }
+          ]
+        },
+        "related_badge_templates": [
+          {
+            "id": "9ed10e26-1c75-4cc0-a5a5-6b288317f7d1",
+            "name": "IBM Generative AI Engineering Professional Certificate",
+            "image": {
+              "id": "7a396414-a483-4e56-a8e7-03d399ca6d64",
+              "url": "https://images.credly.com/images/7a396414-a483-4e56-a8e7-03d399ca6d64/SN_20IBM_20Generative_20AI_20Engineering_20Prof_20Cert.png"
+            },
+            "image_url": "https://images.credly.com/images/7a396414-a483-4e56-a8e7-03d399ca6d64/SN_20IBM_20Generative_20AI_20Engineering_20Prof_20Cert.png",
+            "updated_at": "2025-10-22T14:02:08.053Z",
+            "url": "https://www.credly.com/org/ibm/badge/ibm-generative-ai-engineering-professional-certific.1"
+          },
+          {
+            "id": "45a32636-b1f2-424b-9c5f-a78112462829",
+            "name": "IBM Generative AI Engineering Professional Certificate",
+            "image": {
+              "id": "468eaf1a-197c-44e2-9bd1-2f75bb7b5feb",
+              "url": "https://images.credly.com/images/468eaf1a-197c-44e2-9bd1-2f75bb7b5feb/Coursera_20IBM_20Generative_20AI_20Engineering_20Prof_20Cert.png"
+            },
+            "image_url": "https://images.credly.com/images/468eaf1a-197c-44e2-9bd1-2f75bb7b5feb/Coursera_20IBM_20Generative_20AI_20Engineering_20Prof_20Cert.png",
+            "updated_at": "2026-02-17T23:05:30.604Z",
+            "url": "https://www.credly.com/org/ibm/badge/ibm-generative-ai-engineering-professional-certific"
+          },
+          {
+            "id": "e75cc8fb-cce1-463c-9405-bf684d24766a",
+            "name": "Generative AI Engineering with Transformers & LLMs",
+            "image": {
+              "id": "6387f397-234b-480c-a0a0-4f9d6f8654a8",
+              "url": "https://images.credly.com/images/6387f397-234b-480c-a0a0-4f9d6f8654a8/blob"
+            },
+            "image_url": "https://images.credly.com/images/6387f397-234b-480c-a0a0-4f9d6f8654a8/blob",
+            "updated_at": "2025-10-22T13:59:13.410Z",
+            "url": "https://www.credly.com/org/ibm/badge/generative-ai-engineering-with-transformers-llms"
+          }
+        ],
+        "alignments": [],
+        "badge_template_activities": [
+          {
+            "id": "6243786d-8ccf-4dc9-bbb4-10290ed40c95",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Successful completion of Build RAG Applications: Get Started on Coursera.org.",
+            "url": "https://www.coursera.org/learn/build-rag-applications-get-started?utm_source=IBM&utm_medium=institutions&utm_campaign=IBMBadge"
+          }
+        ],
+        "endorsements": [],
+        "skills": [
+          {
+            "id": "fc5785bd-3f05-46df-9673-a430827b6c7b",
+            "name": "Generative AI (GenAI)",
+            "vanity_slug": "generative-ai-genai",
+            "canonical": false
+          },
+          {
+            "id": "1f6d4d6f-a5a1-49b0-ab8e-9fdd2dac72e7",
+            "name": "Gradio",
+            "vanity_slug": "gradio",
+            "canonical": true
+          },
+          {
+            "id": "7b311ed6-a508-41c5-8923-61e090b1f938",
+            "name": "LangChain",
+            "vanity_slug": "langchain",
+            "canonical": true
+          },
+          {
+            "id": "d683ae71-b086-4aeb-a2c3-49ecc8c1f188",
+            "name": "LlamaIndex",
+            "vanity_slug": "llamaindex",
+            "canonical": true
+          },
+          {
+            "id": "0a8004e6-ad72-4ea9-b015-76fb9b42a3af",
+            "name": "Natural Language Processing (NLP)",
+            "vanity_slug": "natural-language-processing-nlp",
+            "canonical": true
+          },
+          {
+            "id": "f7de4def-29e9-472a-8186-91e06137adaa",
+            "name": "PWID-B1014600",
+            "vanity_slug": "pwid-b1014600",
+            "canonical": false
+          },
+          {
+            "id": "aab11058-8b15-42ca-954f-67704a173d7f",
+            "name": "RAG",
+            "vanity_slug": "rag",
+            "canonical": false
+          }
+        ]
+      },
+      "image": {
+        "id": "5f826bbb-5028-4ed0-aa9b-f5d402f96a0b",
+        "url": "https://images.credly.com/images/5f826bbb-5028-4ed0-aa9b-f5d402f96a0b/Coursera_20Build_20RAG_20Applications_20Get_20Started.png"
+      },
+      "image_url": "https://images.credly.com/images/5f826bbb-5028-4ed0-aa9b-f5d402f96a0b/Coursera_20Build_20RAG_20Applications_20Get_20Started.png",
+      "evidence": []
+    },
+    {
       "id": "f8b0c251-3df6-49ec-8fc0-d2fa9d1620ee",
       "expires_at_date": null,
       "issued_at_date": "2026-12-16",
@@ -475,20 +692,6 @@
         "alignments": [],
         "badge_template_activities": [
           {
-            "id": "8225d47d-46c6-4ab7-aec4-c6ac333cf4af",
-            "activity_type": "Course",
-            "required_badge_template_id": null,
-            "title": "Complete AI Literacy, a prescribed set of modules designed by IBM.",
-            "url": null
-          },
-          {
-            "id": "80fbb5cd-a99a-43ec-b606-524ddb061db5",
-            "activity_type": "Assessment",
-            "required_badge_template_id": null,
-            "title": "Pass the end-of-module quizzes with a score of 80% or higher.",
-            "url": null
-          },
-          {
             "id": "e3785d0e-d34a-4d1b-a824-2485ce208340",
             "activity_type": "Other",
             "required_badge_template_id": null,
@@ -503,10 +706,24 @@
             "url": "http://ibm.biz/BdeReN"
           },
           {
+            "id": "8225d47d-46c6-4ab7-aec4-c6ac333cf4af",
+            "activity_type": "Course",
+            "required_badge_template_id": null,
+            "title": "Complete AI Literacy, a prescribed set of modules designed by IBM.",
+            "url": null
+          },
+          {
             "id": "0e59fc50-cce9-4c77-a37c-f2622aa941ca",
             "activity_type": "Member",
             "required_badge_template_id": null,
             "title": "This digital credential is available to registered users of IBM SkillsBuild:",
+            "url": null
+          },
+          {
+            "id": "80fbb5cd-a99a-43ec-b606-524ddb061db5",
+            "activity_type": "Assessment",
+            "required_badge_template_id": null,
+            "title": "Pass the end-of-module quizzes with a score of 80% or higher.",
             "url": null
           }
         ],
@@ -731,17 +948,17 @@
         ],
         "badge_template_activities": [
           {
-            "id": "e7468d08-1acf-407f-b2a2-8401cac1b5fd",
-            "activity_type": "Education Experience",
-            "required_badge_template_id": null,
-            "title": "Instructional strategies include: audio visual materials, computer-based training.",
-            "url": null
-          },
-          {
             "id": "57d28469-f74b-4062-b074-ce9770bb4e85",
             "activity_type": "Assessment",
             "required_badge_template_id": null,
             "title": "The methods of assessment include quizzes, peer review graded projects with rubric and more with a minimum passing score of 80%.",
+            "url": null
+          },
+          {
+            "id": "e7468d08-1acf-407f-b2a2-8401cac1b5fd",
+            "activity_type": "Education Experience",
+            "required_badge_template_id": null,
+            "title": "Instructional strategies include: audio visual materials, computer-based training.",
             "url": null
           }
         ],
@@ -1336,17 +1553,17 @@
         ],
         "badge_template_activities": [
           {
-            "id": "5baddd08-8638-4c3e-acf0-15d026d73989",
-            "activity_type": "Education Experience",
-            "required_badge_template_id": null,
-            "title": "Instructional strategies include: audio visual materials, computer-based training.",
-            "url": null
-          },
-          {
             "id": "4e5aa135-dfd5-4f13-b39c-c0f96fd169ce",
             "activity_type": "Assessment",
             "required_badge_template_id": null,
             "title": "The methods of assessment include quizzes, peer review graded projects with rubric and more with a minimum passing score of 80%.",
+            "url": null
+          },
+          {
+            "id": "5baddd08-8638-4c3e-acf0-15d026d73989",
+            "activity_type": "Education Experience",
+            "required_badge_template_id": null,
+            "title": "Instructional strategies include: audio visual materials, computer-based training.",
             "url": null
           }
         ],
@@ -3270,9 +3487,9 @@
     }
   ],
   "metadata": {
-    "count": 16,
+    "count": 17,
     "current_page": 1,
-    "total_count": 16,
+    "total_count": 17,
     "total_pages": 1,
     "per": 48,
     "previous_page_url": null,
